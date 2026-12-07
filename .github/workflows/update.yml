@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.redeploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -60,5 +60,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # Pages 가 가끔 "Deployment failed, try again later" 로 거절한다. 그럴 때 한 번 더 올린다.
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: 배포 실패 시 잠시 기다리기
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: redeploy
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
