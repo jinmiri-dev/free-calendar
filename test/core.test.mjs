@@ -179,6 +179,22 @@ test('toReport: 기관이나 상태를 못 읽으면 버리고, 날짜가 이상
   assert.equal(toReport({ number: 2, body, created_at: '2026-12-05T20:00:00Z', html_url: 'u' }, config).date, '2026-12-06');
 });
 
+test('toReport: 앞날이나 오래된 날짜는 등록일로 바꾸고, 링크·전화번호·욕설이 든 제보는 버린다', () => {
+  const at = { created_at: '2026-12-05T02:00:00Z', html_url: 'u' };
+  assert.equal(toReport({ number: 3, body: ISSUE_BODY.replace('2026-12-05', '2027-03-01'), ...at }, config).date, '2026-12-05');
+  assert.equal(toReport({ number: 4, body: ISSUE_BODY.replace('2026-12-05', '2026-10-01'), ...at }, config).date, '2026-12-05');
+  assert.equal(toReport({ number: 5, body: ISSUE_BODY.replace('_No response_', '문의 010-1234-5678'), ...at }, config), null);
+  assert.equal(toReport({ number: 6, body: ISSUE_BODY.replace('_No response_', '싸게 팝니다 www.spam.kr'), ...at }, config), null);
+});
+
+test('toItem: 주소가 http(s) 가 아니거나 공백이 섞인 글은 버린다', () => {
+  const mk = (url) => toItem({ title: '부산은행 달력 무료 배부 시작', source: 's', url, publishedAt: '2026-12-01T08:00:00.000Z' }, config, 'google-news');
+  assert.ok(mk('https://example.com/a'));
+  assert.equal(mk('javascript:alert(1)'), null);
+  assert.equal(mk('https://example.com/a\nBEGIN:VALARM'), null);
+  assert.equal(mk(undefined), null);
+});
+
 test('buildIcs: 종일 일정으로 내보낸다', () => {
   const ics = buildIcs('은행 달력 알리미', [
     { uid: 'a1', date: '2026-12-01', summary: '하나은행 달력 배부 시작', description: '출처, 매일신문', url: 'https://a' },

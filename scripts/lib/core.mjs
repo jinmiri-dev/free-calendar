@@ -1,5 +1,6 @@
 // 수집·분류에 쓰는 순수 함수 모음. 네트워크와 파일은 update.mjs 가 맡는다.
 import { createHash } from 'node:crypto';
+import { isShowable } from '../../assets/reports.js';
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -169,6 +170,8 @@ const normTitle = (title) => title.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
 
 export function toItem(raw, config, via) {
   const text = `${raw.title} ${raw.snippet || ''}`;
+  // 주소는 화면 링크, 알림 글, 캘린더 파일에 그대로 들어가므로 형식이 어긋나면 받지 않는다.
+  if (!/^https?:\/\/\S+$/.test(raw.url || '')) return null;
   if (!/달력|캘린더/.test(text) || NOT_A_CALENDAR.test(text)) return null;
   const free = FREE.test(text);
   if (PAID.test(text) && !free && !SOLDOUT.test(text)) return null;
@@ -287,19 +290,23 @@ export function toReport(issue, config) {
   if (!inst || !status) return null;
   const sido = config.regions.some((r) => r.name === f['시·도']) ? f['시·도'] : '';
   const given = f['확인한 날짜'] || '';
-  const valid = /^\d{4}-\d{2}-\d{2}$/.test(given) && Number.isFinite(Date.parse(given));
-  return {
+  const posted = kstDate(issue.created_at);
+  const oldest = new Date(Date.parse(`${posted}T00:00:00Z`) - 8 * 86400 * 1000).toISOString().slice(0, 10);
+  const valid = /^\d{4}-\d{2}-\d{2}$/.test(given) && Number.isFinite(Date.parse(given)) && given <= posted && given >= oldest;
+  const report = {
     id: issue.number,
     institution: inst.id,
     sido,
     district: plain(f['구·군'], 20),
     branch: plain(f['지점 이름'], 40),
     status,
-    date: valid ? given : kstDate(issue.created_at),
+    date: valid ? given : posted,
     note: plain(f['메모'], 200),
     createdAt: issue.created_at,
     url: issue.html_url,
   };
+  // 사이트 안 제보와 같은 기준으로 링크, 전화번호, 욕설이 든 글은 싣지 않는다.
+  return isShowable(report) ? report : null;
 }
 
 const icsText = (s) => String(s).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\r?\n/g, '\\n');

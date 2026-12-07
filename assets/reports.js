@@ -10,7 +10,7 @@ const tidy = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const addDays = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 86400000).toISOString().slice(0, 10);
 
 export function isShowable(report) {
-  return !BLOCKED.test(`${report.district} ${report.branch} ${report.note}`);
+  return !BLOCKED.test(`${report.sido ?? ''} ${report.district} ${report.branch} ${report.note}`);
 }
 
 // 올리기 전에 확인한다. 통과하면 { ok: true, report }, 아니면 { ok: false, error }.
@@ -77,7 +77,8 @@ export function recentQuery(sinceIso, limit = 300) {
 }
 
 // runQuery 응답에서 쓸 수 있는 제보만 꺼낸다. 규칙을 비켜 간 이상한 글은 여기서 한 번 더 거른다.
-export function fromQueryResponse(rows, institutionIds) {
+// 화면을 거치지 않고 직접 보낸 글은 날짜와 시·도가 엉터리일 수 있어 올린 시각과 지역 목록에 맞춰 본다.
+export function fromQueryResponse(rows, institutionIds, regionNames) {
   const out = [];
   for (const row of Array.isArray(rows) ? rows : []) {
     const doc = row.document;
@@ -86,6 +87,11 @@ export function fromQueryResponse(rows, institutionIds) {
     for (const key of FIELDS) report[key] = tidy(doc.fields[key]?.stringValue);
     if (!institutionIds.includes(report.institution) || !STATUSES.includes(report.status)) continue;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(report.date) || !report.branch || !report.createdAt) continue;
+    const postedMs = Date.parse(report.createdAt);
+    if (Number.isNaN(postedMs) || Number.isNaN(Date.parse(report.date))) continue;
+    const postedDay = new Date(postedMs + 9 * 3600000).toISOString().slice(0, 10);
+    if (report.date > postedDay || report.date < addDays(postedDay, -8)) continue;
+    if (regionNames && !regionNames.includes(report.sido)) continue;
     if (report.branch.length > LIMITS.branch || report.note.length > LIMITS.note || report.district.length > LIMITS.district) continue;
     if (!isShowable(report)) continue;
     out.push(report);

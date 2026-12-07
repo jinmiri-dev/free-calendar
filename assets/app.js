@@ -137,7 +137,7 @@ async function refreshLive() {
       method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(recentQuery(since)),
     });
     if (!res.ok) throw new Error(String(res.status));
-    const reports = fromQueryResponse(await res.json(), REPORT_INST_IDS);
+    const reports = fromQueryResponse(await res.json(), REPORT_INST_IDS, config.regions.map((r) => r.name));
     const key = reports.map((r) => r.id).join(',');
     if (key === liveKey && !liveFailed) return false;
     liveKey = key;

@@ -78,6 +78,22 @@ test('fromQueryResponse: 쓸 수 있는 제보만 꺼내고, 규칙을 비켜 �
   assert.deepEqual(fromQueryResponse({ error: {} }, ids), []);
 });
 
+test('fromQueryResponse: 화면을 거치지 않고 직접 보낸 이상한 글도 버린다', () => {
+  const rows = [
+    doc('ok', good),
+    doc('future', { ...good, date: '2027-01-15' }),
+    doc('stale', { ...good, date: '2026-11-01' }),
+    doc('nodate', { ...good, date: '2026-13-45' }),
+    doc('rude-sido', { ...good, sido: '씨발' }),
+    doc('fake-sido', { ...good, sido: 'ㅋㅋㅋ' }),
+  ];
+  assert.deepEqual(fromQueryResponse(rows, ids, regions).map((r) => r.id), ['ok']);
+  // 한국 시간으로 자정을 막 넘긴 글은 그날 날짜로 올릴 수 있다.
+  const midnight = doc('kst', { ...good, date: '2026-12-07' }, '2026-12-06T15:30:00Z');
+  assert.equal(fromQueryResponse([midnight], ids, regions).length, 1);
+  assert.equal(isShowable({ sido: '좆', district: '', branch: '서면지점', note: '' }), false);
+});
+
 test('pickReportAlerts: 지난번 확인 뒤에 올라온 내 지역 제보만 알린다', () => {
   const mk = (id, patch, createdAt) => ({ id, ...good, ...patch, createdAt });
   const reports = [

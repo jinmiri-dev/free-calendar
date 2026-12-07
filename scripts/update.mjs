@@ -185,7 +185,7 @@ async function collectLiveReports(config) {
   });
   if (!res.ok) throw new Error(`Firestore ${res.status}`);
   const ids = config.institutions.filter((i) => i.id !== 'common').map((i) => i.id);
-  return fromQueryResponse(await res.json(), ids);
+  return fromQueryResponse(await res.json(), ids, config.regions.map((r) => r.name));
 }
 const mdSafe = (s) => s.replace(/[@`\[\]<>]/g, ' ').replace(/\s+/g, ' ').trim();
 
