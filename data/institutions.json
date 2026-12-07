@@ -65,7 +65,7 @@
     ]
   },
   "communityQueries": ["은행 달력", "부산은행 달력", "우체국 달력", "농협 달력", "달력 배부", "달력 무료 나눔"],
-  "firebase": {"projectId": "", "apiKey": ""},
+  "firebase": {"projectId": "free-calendar-e0507", "apiKey": ""},
   "repo":"jinmiri-dev/free-calendar",
   "alerts": {"watch":["busan","hana","nh","post","kyongnam"],"watchStartOnly":["common"],"regions":["부산"],"seasonStart":"11-15"}
 }
