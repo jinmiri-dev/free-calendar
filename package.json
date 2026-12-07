@@ -1,0 +1,10 @@
+{
+  "name": "free-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "update": "node scripts/update.mjs",
+    "serve": "npx --yes http-server . -p 4173 -c-1"
+  }
+}

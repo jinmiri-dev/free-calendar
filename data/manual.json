@@ -1,0 +1,100 @@
+{
+ "schedules": [
+  {
+   "id": "nh-allone-2027",
+   "institution": "nh",
+   "title": "농협 NH올원뱅크 앱 달력 응모",
+   "startDate": "2026-11-12",
+   "endDate": "2026-12-13",
+   "event": true,
+   "note": "NH올원뱅크 앱에서 응모하면 2만 명을 추첨해 2027년 탁상달력을 무료로 보내 줍니다. 영업점과 지역 농·축협 창구 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "kb-luck-2027",
+   "institution": "kb",
+   "title": "KB스타뱅킹 '2027 행운 꾸러미' 응모",
+   "startDate": null,
+   "endDate": "2026-12-11",
+   "event": true,
+   "note": "KB스타뱅킹 앱 미션에 응모하면 5,000명을 추첨해 탁상 일력이 든 꾸러미를 줍니다. 영업점 달력 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "KB국민은행, '행운 꾸러미' 경품 행사...은행, 연말 이벤트 '풍성'",
+   "sourceName": "초이스경제",
+   "sourceUrl": "http://www.choicenews.co.kr/news/articleView.html?idxno=173805",
+   "sourceDate": "2026-12-05"
+  },
+  {
+   "id": "busan-2027",
+   "institution": "busan",
+   "startDate": null,
+   "note": "2027년 달력 28만 8,500부 제작(벽걸이 1단 13만 4,500부, 3단 4만 부, 탁상 9만 4,000부, 한 장짜리 2만 부). 제작업체 납품 기한은 11월 27일이고, 영업점 배부 시작일은 확인하지 못했습니다.",
+   "sourceTitle": "[입찰공고] 2027년도 BNK금융그룹 달력 제작",
+   "sourceName": "BNK금융그룹 홈페이지",
+   "sourceUrl": "https://www.bnkfg.com/02/02.jsp?dataSeqNo=6964&dataPageNo=1&dataWhere=",
+   "sourceDate": "2026-09-04"
+  },
+  {
+   "id": "kyongnam-2027",
+   "institution": "kyongnam",
+   "startDate": null,
+   "note": "2027년 달력 17만 680부 제작. 제작업체 납품 기한은 11월 27일이고, 영업점 배부 시작일은 확인하지 못했습니다.",
+   "sourceTitle": "[입찰공고] 2027년도 BNK금융그룹 달력 제작",
+   "sourceName": "BNK금융그룹 홈페이지",
+   "sourceUrl": "https://www.bnkfg.com/02/02.jsp?dataSeqNo=6964&dataPageNo=1&dataWhere=",
+   "sourceDate": "2026-09-04"
+  },
+  {
+   "id": "post-2027",
+   "institution": "post",
+   "startDate": null,
+   "note": "11월 22일 기사에 이미 배포가 시작됐다고 나왔지만 근거는 커뮤니티의 수령 인증 글입니다. 공식 시작일과 조건은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "hana-2027",
+   "institution": "hana",
+   "startDate": null,
+   "note": "하나금융이 하정우 작가 그림의 2027년 달력 패키지를 예고했다는 보도만 있습니다. 영업점 배부 시작일과 조건은 확인하지 못했습니다.",
+   "sourceTitle": "\"재물복 불러온다\" 은행 영업점에 달력 '오픈런' 사연은?",
+   "sourceName": "이코노미스트",
+   "sourceUrl": "https://economist.co.kr/article/view/ecn202612040038",
+   "sourceDate": "2026-12-06"
+  },
+  {
+   "id": "woori-2027",
+   "institution": "woori",
+   "startDate": null,
+   "note": "무형유산을 주제로 한 2027년 탁상달력을 배포한다고 11월 3일 밝혔습니다. 영업점 배부 시작일은 기사에 없습니다.",
+   "sourceTitle": "우리금융, '2027 탁상달력'에 무형유산 이야기 담는다",
+   "sourceName": "메트로신문",
+   "sourceUrl": "https://www.metroseoul.co.kr/article/20261103500237",
+   "sourceDate": "2026-11-03"
+  },
+  {
+   "id": "im-2027",
+   "institution": "im",
+   "startDate": null,
+   "note": "12월 초부터 영업점마다 차례로 배부하고 있습니다(점포마다 날짜가 다름). 탁상, 벽걸이 그림, 벽걸이 숫자 세 종류입니다.",
+   "sourceTitle": "은행권 신년달력 배포 시작…수요 증가에 웃돈 거래도",
+   "sourceName": "매일신문",
+   "sourceUrl": "https://www.imaeil.com/page/view/2026120114323922043",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "common-2027",
+   "institution": "common",
+   "startDate": null,
+   "note": "5대 은행이 2027년 달력을 모두 606만 부(벽걸이 226만, 탁상 380만) 만들었습니다. 이르면 10월 말부터 영업점에 도착했고, 언제 누구에게 몇 부를 줄지는 영업점이 정합니다.",
+   "sourceTitle": "5대 은행 새해 달력 606만부 제작",
+   "sourceName": "서울경제TV",
+   "sourceUrl": "https://www.sentv.co.kr/article/view/sentv202612070011",
+   "sourceDate": "2026-12-07"
+  }
+ ]
+}

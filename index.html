@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료달력 | 새해 달력, 어디서 언제 나눠 주나</title>
+<meta name="description" content="은행, 우체국, 공공기관, 이벤트에서 무료로 나눠 주는 새해 달력 소식을 한 달력에 모았습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='24' rx='3' fill='%23fffdf8' stroke='%231f1c18' stroke-width='2'/%3E%3Crect x='3' y='5' width='26' height='9' rx='3' fill='%23c8372d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div>
+      <h1 class="brand"><span class="brand-free">무료</span>달력</h1>
+      <p class="tagline">새해 달력, 어디서 언제 나눠 주는지 한 달력에 모읍니다</p>
+    </div>
+    <p class="updated" id="updated" aria-live="polite"></p>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="caution">뉴스와 커뮤니티 글 제목을 자동으로 모아 분류한 것이라 틀릴 수 있습니다. 헛걸음하지 않으려면 가기 전에 지점에 전화로 확인하세요.</p>
+
+  <div class="newbar" id="newbar" hidden></div>
+
+  <section class="now" id="now" hidden aria-labelledby="now-title">
+    <h2 id="now-title">지금 진행 중인 무료 나눔</h2>
+    <ul class="now-list" id="now-list"></ul>
+  </section>
+
+  <section class="filters" aria-label="보고 싶은 지역과 기관 고르기">
+    <div class="filter-row">
+      <label class="field">
+        <span>지역</span>
+        <select id="sido"></select>
+      </label>
+      <label class="field" id="district-field" hidden>
+        <span>구·군</span>
+        <select id="district"></select>
+      </label>
+      <div class="field">
+        <span id="type-label">종류</span>
+        <div class="seg" id="types" role="group" aria-labelledby="type-label"></div>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="기관 고르기"></div>
+  </section>
+
+  <main class="board">
+    <section class="cal" aria-label="달력">
+      <div class="cal-head">
+        <button type="button" class="nav" id="prev" aria-label="이전 달">‹</button>
+        <h2 class="cal-title" id="cal-title" aria-live="polite"></h2>
+        <button type="button" class="nav" id="next" aria-label="다음 달">›</button>
+        <button type="button" class="today-btn" id="today">오늘</button>
+      </div>
+      <div class="dow" aria-hidden="true"><span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <aside class="day" id="day" aria-live="polite" aria-label="고른 날의 소식"></aside>
+  </main>
+
+  <section class="status" aria-labelledby="status-title">
+    <h2 id="status-title">기관별 현황</h2>
+    <ul class="status-list" id="status-list"></ul>
+  </section>
+
+  <section class="alarm" aria-labelledby="alarm-title">
+    <h2 id="alarm-title">알림 받기</h2>
+    <div class="alarm-grid" id="alarm"></div>
+  </section>
+
+  <footer class="foot" id="foot"></footer>
+</div>
+
+<noscript><p class="wrap">이 사이트는 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
