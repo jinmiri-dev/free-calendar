@@ -4,6 +4,11 @@ const KIND_LABEL = {
   period: '기간 이벤트', deadline: '응모 마감', schedule: '배부 시작', start: '배부 소식', soldout: '품귀·소진', got: '받았다는 글', info: '소식',
   have: '있음 제보', out: '소진 제보', notyet: '배부 전 제보', cond: '조건부 제보',
 };
+// 달력 칸은 좁아서 짧은 말로 쓴다.
+const CELL_LABEL = {
+  period: '이벤트', deadline: '마감', schedule: '배부 시작', start: '배부', soldout: '품귀', got: '받음', info: '소식',
+  have: '있음 제보', out: '소진 제보', notyet: '배부 전', cond: '조건부',
+};
 const KIND_ORDER = ['schedule', 'period', 'deadline', 'have', 'out', 'cond', 'notyet', 'got', 'start', 'soldout', 'info'];
 const GOOD = new Set(['schedule', 'period', 'have', 'got']);
 const BAD = new Set(['soldout', 'out', 'deadline']);
@@ -168,7 +173,7 @@ function renderFilters() {
     counts.set(e.inst, (counts.get(e.inst) || 0) + 1);
   }
   const chips = config.institutions.filter(instVisible).map((inst) => h('button', {
-    type: 'button', class: 'chip', 'aria-pressed': String(state.selected.has(inst.id)),
+    type: 'button', class: `chip${counts.get(inst.id) ? '' : ' quiet'}`, 'aria-pressed': String(state.selected.has(inst.id)),
     onclick: () => {
       if (state.selected.has(inst.id)) state.selected.delete(inst.id);
       else state.selected.add(inst.id);
@@ -189,7 +194,7 @@ function groupForCell(dayEntries) {
   for (const e of dayEntries) {
     const label = labelOf(e);
     const key = `${e.inst}|${label}`;
-    if (!groups.has(key)) groups.set(key, { inst: INST.get(e.inst), kind: e.kind, label, clusters: new Set() });
+    if (!groups.has(key)) groups.set(key, { inst: INST.get(e.inst), kind: e.kind, label: e.kind === 'soldout' && COMMUNITY.has(e.via) ? '못 받음' : CELL_LABEL[e.kind], clusters: new Set() });
     groups.get(key).clusters.add(e.cluster);
   }
   return [...groups.values()].sort((a, b) => KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind) || b.clusters.size - a.clusters.size);

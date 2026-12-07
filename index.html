@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>무료달력 | 새해 달력, 어디서 언제 나눠 주나</title>
 <meta name="description" content="은행, 우체국, 공공기관, 이벤트에서 무료로 나눠 주는 새해 달력 소식을 한 달력에 모았습니다.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='24' rx='3' fill='%23fffdf8' stroke='%231f1c18' stroke-width='2'/%3E%3Crect x='3' y='5' width='26' height='9' rx='3' fill='%23c8372d'/%3E%3C/svg%3E">
@@ -11,6 +12,7 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip" href="#cal">달력으로 건너뛰기</a>
 <header class="top">
   <div class="wrap top-in">
     <div>
@@ -50,7 +52,7 @@
   </section>
 
   <main class="board">
-    <section class="cal" aria-label="달력">
+    <section class="cal" id="cal" aria-label="달력" tabindex="-1">
       <div class="cal-head">
         <button type="button" class="nav" id="prev" aria-label="이전 달">‹</button>
         <h2 class="cal-title" id="cal-title" aria-live="polite"></h2>
@@ -58,7 +60,8 @@
         <button type="button" class="today-btn" id="today">오늘</button>
       </div>
       <div class="dow" aria-hidden="true"><span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
-      <div class="grid" id="grid"></div>
+      <div class="grid" id="grid"><p class="loading">소식을 불러오는 중입니다.</p></div>
+      <p class="legend">점 색은 기관, 글자는 소식 종류입니다. <b>배부</b> 나눠 준다는 글 · <b>받음</b> 받았다는 글 · <b>품귀</b> 동났다는 글 · <b>이벤트</b> 기간이 정해진 나눔 · <b>마감</b> 응모가 끝나는 날</p>
     </section>
 
     <aside class="day" id="day" aria-live="polite" aria-label="고른 날의 소식"></aside>
