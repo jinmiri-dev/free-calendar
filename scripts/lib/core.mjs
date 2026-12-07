@@ -82,10 +82,12 @@ const SOLDOUT = /품귀|소진|품절|동났|동나|대란|웃돈|중고|구하�
 const FREE = /무료|증정|배부|배포|나눔|나눠|선착순/;
 const WEAK_START = /무료|증정|배부|배포|나눔|나눠|받는\s*(법|방법)/;
 const PAID = /판매|펀딩|구매|출시|굿즈|가격|할인/;
-const NOT_A_CALENDAR = /공모주|청약|분양|배경화면|(경제|증시|축제|공연|입시|일정)\s*달력/;
+const NOT_A_CALENDAR = /공모주|청약|분양|배경화면|(경제|증시|축제|공연|입시|일정)\s*달력|달력(만|을)?\s*넘[기긴겨]/;
 
 // 블로그·카페·커뮤니티 글에서만 보는 말투.
-const GOT = /받았|받음|받아\s?왔|받아옴|받고\s?왔|수령|겟또|겟함|득템|얻었|챙겼|주더라|주네|주심/;
+const GOT = /받았|받음|받아\s?왔|받아옴|받고\s?왔|수령|겟또|겟함|득템|얻었|챙겼|주더라|주네|주심|수확|인심\s?좋|놔[뒀둿]|가져가라/;
+// "벌써 나왔나봐", "지금 배포중"처럼 나눠 주기 시작했다는 말.
+const OUT_NOW = /나왔|나왓|나옴|풀렸|(배포|배부)\s?중/;
 const MISSED = /없대|없다|없음|없더라|없네|안\s?주|안\s?줌|못\s?받|다\s?나갔|떨어졌|끝났/;
 const RUDE = /시발|씨발|ㅅㅂ|ㅆㅂ|좆|ㅈㄴ|존나|병신|ㅄ|새끼|지랄|틀딱|한남|한녀|미친/;
 const QUESTION = /\?|냐\s*$|나요|인가요|할까|있나\s*$|어디서/;
@@ -95,6 +97,7 @@ export function classifyKind(text, community = false) {
   if (community) {
     if (MISSED.test(text) || SOLDOUT.test(text)) return 'soldout';
     if (GOT.test(text)) return 'got';
+    if (OUT_NOW.test(text)) return 'start';
   }
   if (STRONG_START.test(text)) return 'start';
   if (SOLDOUT.test(text)) return 'soldout';
@@ -183,6 +186,8 @@ export function toItem(raw, config, via) {
   const kind = classifyKind(text, community);
   // 커뮤니티 글은 잡담이 많아서 받았다, 못 받았다, 나눠 준다는 글만 남긴다.
   if (community && (kind === 'info' || RUDE.test(text) || QUESTION.test(raw.title))) return null;
+  // 어디 달력인지 모르는 "달력 나왔네"는 굿즈나 교회 달력 얘기일 때가 많아 받지 않는다.
+  if (community && kind === 'start' && institutions[0] === 'event' && !free) return null;
 
   const date = kstDate(raw.publishedAt);
   const regions = matchRegions(text, config.regions);

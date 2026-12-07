@@ -64,7 +64,7 @@
       {"name":"해운대구","keywords":["해운대","센텀","좌동","반여"]}
     ]
   },
-  "communityQueries": ["은행 달력", "부산은행 달력", "우체국 달력", "농협 달력", "달력 배부", "달력 무료 나눔"],
+  "communityQueries": ["은행 달력", "부산은행 달력", "우체국 달력", "농협 달력", "달력 배부", "달력 무료 나눔", "하나은행 달력", "국민은행 달력", "신한은행 달력", "우리은행 달력", "기업은행 달력", "경남은행 달력", "새마을금고 달력", "신협 달력", "수협 달력"],
   "firebase": {"projectId": "free-calendar-e0507", "apiKey": ""},
   "repo":"jinmiri-dev/free-calendar",
   "alerts": {"watch":["busan","hana","nh","post","kyongnam"],"watchStartOnly":["common"],"regions":["부산"],"seasonStart":"11-15"}

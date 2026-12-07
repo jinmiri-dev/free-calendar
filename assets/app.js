@@ -398,8 +398,10 @@ function renderStatus() {
     .filter((inst) => instVisible(inst) && (!state.selected.size || state.selected.has(inst.id)))
     .map((inst) => {
       const mine = entries.filter((e) => e.inst === inst.id && regionOk(e));
-      const [tone, text] = statusOf(inst, mine);
       const facts = schedules.filter((s) => s.institution === inst.id);
+      let [tone, text] = statusOf(inst, mine);
+      // 새 소식은 없어도 확인해 둔 내용이 있으면 "소식 없음"이라고 하지 않는다.
+      if (tone === 'none' && facts.length) text = '참고할 내용 있음';
       const latest = mine.filter((e) => e.type === 'item').sort((a, b) => (a.posted < b.posted ? 1 : -1))[0];
       const detail = h('div', { class: 's-detail' });
       for (const s of facts) detail.append(h('p', {}, h('strong', {}, s.note), ' ', link(s.sourceUrl, `출처 ${s.sourceName}`)));

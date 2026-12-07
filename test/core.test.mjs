@@ -249,6 +249,26 @@ test('toItem: 커뮤니티 글은 받았다·못 받았다는 글만 남기고 �
   assert.equal(toItem({ title: '우리은행 달력 겟또', source: 's', url: 'https://a', publishedAt: '2026-12-06T11:55:00.000Z' }, config, 'google-news').kind, 'info');
 });
 
+test('toItem: 커뮤니티 글의 "놔뒀더라, 인심 좋네, 나왔나봐" 같은 말투도 소식으로 읽는다', () => {
+  const mk = (title) => toItem({ title, source: 's', url: 'https://a', publishedAt: '2026-12-01T11:55:00.000Z' }, config, 'dcinside');
+  assert.equal(mk('하나은행은 달력 걍 가져가라고 놔둿더라').kind, 'got');
+  assert.deepEqual(mk('하나은행은 달력 걍 가져가라고 놔둿더라').institutions, ['hana']);
+  assert.equal(mk('새마을금고 달력 인심좋네').kind, 'got');
+  assert.equal(mk('달력 3개 수확완료 ㅠ').kind, 'got');
+  assert.equal(mk('은행달력 벌써 나왔나봐').kind, 'start');
+  assert.equal(mk('신한은행 달력 지금 배포중').kind, 'start');
+  // 여전히 버리는 글
+  assert.equal(mk('농협 달력 나왓어?'), null);
+  assert.equal(mk('우체국 달력 나올시기구나'), null);
+  assert.equal(mk('우리은행 2027년 달력 모델 안바뀐거 보면'), null);
+  assert.equal(mk('2027년 달력이 나왔네요'), null);
+});
+
+test('toItem: 달력이 날짜 넘긴다는 비유로만 쓰인 기사는 버린다', () => {
+  const raw = { title: "세 번째 '처분예정일'… 1107억 상상인저축은행 매각, 달력만 넘긴다", source: 's', url: 'https://a', publishedAt: '2026-10-12T01:00:00.000Z' };
+  assert.equal(toItem(raw, config, 'google-news'), null);
+});
+
 test('clusterItems: 받아쓴 기사는 먼저 나온 글로 묶고, 다른 소식은 따로 둔다', () => {
   const mk = (title, publishedAt) => toItem({ title, source: 's', url: 'https://a', publishedAt }, config, 'google-news');
   const a = mk('한화, 2027년 점자달력 4만부 무료 배포', '2026-10-19T01:00:00.000Z');

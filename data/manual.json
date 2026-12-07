@@ -7,7 +7,7 @@
    "startDate": "2026-11-12",
    "endDate": "2026-12-13",
    "event": true,
-   "note": "NH올원뱅크 앱에서 응모하면 2만 명을 추첨해 2027년 탁상달력을 무료로 보내 줍니다. 영업점과 지역 농·축협 창구 배부일은 확인하지 못했습니다.",
+   "note": "NH올원뱅크 앱에서 응모하면 2만 명을 추첨해 2027년 탁상달력을 무료로 보내 줍니다.",
    "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
    "sourceName": "위키트리",
    "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
@@ -20,7 +20,7 @@
    "startDate": null,
    "endDate": "2026-12-11",
    "event": true,
-   "note": "KB스타뱅킹 앱 미션에 응모하면 5,000명을 추첨해 탁상 일력이 든 꾸러미를 줍니다. 영업점 달력 배부일은 확인하지 못했습니다.",
+   "note": "만 18~29세 전용 멤버십 'KB유스클럽' 가입자만 응모할 수 있습니다(이코노미스트 12월 6일 보도). KB스타뱅킹 앱 미션을 하고 응모하면 5,000명을 추첨해 일력과 다이어리가 든 꾸러미를 줍니다.",
    "sourceTitle": "KB국민은행, '행운 꾸러미' 경품 행사...은행, 연말 이벤트 '풍성'",
    "sourceName": "초이스경제",
    "sourceUrl": "http://www.choicenews.co.kr/news/articleView.html?idxno=173805",
@@ -85,6 +85,116 @@
    "sourceName": "매일신문",
    "sourceUrl": "https://www.imaeil.com/page/view/2026120114323922043",
    "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "hana-last-2027",
+   "institution": "hana",
+   "startDate": null,
+   "note": "지난해에는 12월 1일부터 일부 영업점에서 나눠 줬습니다. 올해도 11월 말에서 12월 초에 본격 배부될 것으로 예상된다는 보도이고, 영업점마다 날짜와 수량이 다릅니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "hana-dc-2027",
+   "institution": "hana",
+   "startDate": null,
+   "note": "12월 1일 커뮤니티 글에 '지금 배포 중이고 통장이나 앱이 있어야 준다'는 말이 있습니다. 누가 어느 지점에서 본 것인지 알 수 없는 익명 글이니 가기 전에 지점에 확인하세요.",
+   "sourceTitle": "은행별 달력 배포 날짜 알려줄게",
+   "sourceName": "디시 기타 국내 드라마 갤러리",
+   "sourceUrl": "https://gall.dcinside.com/board/view/?id=drama_new3&no=24986970",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "shinhan-last-2027",
+   "institution": "shinhan",
+   "startDate": null,
+   "note": "지난해에는 12월 3일부터 일부 영업점에서 나눠 줬습니다. 올해 공식 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "shinhan-dc-2027",
+   "institution": "shinhan",
+   "startDate": null,
+   "note": "12월 1일 커뮤니티 글에 '12월 3일부터 선착순 배포'라는 말이 있습니다. 누가 어느 지점에서 본 것인지 알 수 없는 익명 글이니 가기 전에 지점에 확인하세요.",
+   "sourceTitle": "은행별 달력 배포 날짜 알려줄게",
+   "sourceName": "디시 기타 국내 드라마 갤러리",
+   "sourceUrl": "https://gall.dcinside.com/board/view/?id=drama_new3&no=24986970",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "kb-last-2027",
+   "institution": "kb",
+   "startDate": null,
+   "note": "지난해에는 12월 초 무렵 영업점에서 나눠 줬습니다. 올해 공식 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "kb-dc-2027",
+   "institution": "kb",
+   "startDate": null,
+   "note": "12월 1일 커뮤니티 글에 '12월 중순부터 배포'라는 말이 있습니다. 누가 어느 지점에서 본 것인지 알 수 없는 익명 글이니 가기 전에 지점에 확인하세요.",
+   "sourceTitle": "은행별 달력 배포 날짜 알려줄게",
+   "sourceName": "디시 기타 국내 드라마 갤러리",
+   "sourceUrl": "https://gall.dcinside.com/board/view/?id=drama_new3&no=24986970",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "woori-dc-2027",
+   "institution": "woori",
+   "startDate": null,
+   "note": "12월 1일 커뮤니티 글에 '지금 배포 중'이라는 말이 있습니다. 누가 어느 지점에서 본 것인지 알 수 없는 익명 글이니 가기 전에 지점에 확인하세요.",
+   "sourceTitle": "은행별 달력 배포 날짜 알려줄게",
+   "sourceName": "디시 기타 국내 드라마 갤러리",
+   "sourceUrl": "https://gall.dcinside.com/board/view/?id=drama_new3&no=24986970",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "nh-last-2027",
+   "institution": "nh",
+   "startDate": null,
+   "note": "지난해에는 12월 초에 영업점에서 배부했습니다. 올해 영업점과 지역 농·축협 창구 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "nh-dc-2027",
+   "institution": "nh",
+   "startDate": null,
+   "note": "12월 1일 커뮤니티 글에 '달력 배포가 없다고 써 붙여 놨다'는 말과 '그래도 받아 오는 사람은 늘 있다'는 댓글이 있습니다. 익명 글이고 지점마다 다를 수 있습니다.",
+   "sourceTitle": "은행별 달력 배포 날짜 알려줄게",
+   "sourceName": "디시 기타 국내 드라마 갤러리",
+   "sourceUrl": "https://gall.dcinside.com/board/view/?id=drama_new3&no=24986970",
+   "sourceDate": "2026-12-01"
+  },
+  {
+   "id": "ibk-last-2027",
+   "institution": "ibk",
+   "startDate": null,
+   "note": "지난해에는 12월 초에 배부했습니다. 올해 배부일은 확인하지 못했습니다.",
+   "sourceTitle": "올해도 품귀 예고…돈 들어온다는 '은행 달력' 배포 시기는?",
+   "sourceName": "위키트리",
+   "sourceUrl": "https://www.wikitree.co.kr/articles/1175248",
+   "sourceDate": "2026-11-22"
+  },
+  {
+   "id": "common-openrun-2027",
+   "institution": "common",
+   "startDate": null,
+   "note": "한 은행 지점에서는 12월 1일 문 열기 전부터 줄을 섰고 준비한 달력이 배부 첫날 다 나갔습니다. 은행 이름과 지점은 기사에 없습니다.",
+   "sourceTitle": "\"재물복 불러온다\" 은행 영업점에 달력 '오픈런' 사연은?",
+   "sourceName": "이코노미스트",
+   "sourceUrl": "https://economist.co.kr/article/view/ecn202612040038",
+   "sourceDate": "2026-12-06"
   },
   {
    "id": "common-2027",
