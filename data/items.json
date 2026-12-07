@@ -1,6 +1,160 @@
 {
  "items": [
   {
+   "id": "d61c1c6b9a2e",
+   "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\"",
+   "source": "디시 조국당",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=chokukparty&no=84404",
+   "publishedAt": "2026-12-07T12:23:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "d61c1c6b9a2e"
+  },
+  {
+   "id": "971abaa33a48",
+   "title": "[경인 Pick] ‘걸어두면 돈 된다’ 오픈런… 은행 달력 ‘귀한 몸’",
+   "source": "경인일보",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wREF0WEU3b2N2TUdHSzV4TFkwOEVLSGp1UnN3ek93MFJFRm1wRi1ha2Y5b2VWRkc4dTEtU3dKVS1kRnI1X2kxNEVYenFaZWF6aVE?oc=5",
+   "publishedAt": "2026-12-07T11:19:18.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "971abaa33a48"
+  },
+  {
+   "id": "0923d36517fa",
+   "title": "606만 부 찍었는데 은행달력 품귀…오픈런에 중고거래도",
+   "source": "국제신문",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRERGQjl3amdROU5fRWxubGstczRialp6SzNxNVdUQnBFdE8xbnlLMTJwWGtHcVpaX0FwamRhbjBfZWxGeGNNRnFKTDRtaFhYbnN4YTlNaXZsZUZQRy1sUXpmOGM5M0ZUYzR0M0Z3eVc2dU13aGxQVVRneDkwaGtia3VpYWZpampFcXIyWTZR?oc=5",
+   "publishedAt": "2026-12-07T10:15:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "aaf7b121d6c4",
+   "title": "\"돈 부르는 은행 달력 있나요?\"… 당근마켓선 4만원에 팔리는 ‘귀한 몸’",
+   "source": "www.dt.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12a2FMLUlDVlRqVmk2Ul9OaUcweWxrMDVwOFU5bmtYV2JTOXhBd3F1MmJTbFUwNXBaVmdGQUtGU0JxWUZHcmVaeFRFdFdoZw?oc=5",
+   "publishedAt": "2026-12-07T09:22:38.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "aaf7b121d6c4"
+  },
+  {
+   "id": "6fa4a8be4beb",
+   "title": "경북교육청, 2027년 유·초등교육 주요 정책 담은 달력형 자료 배부",
+   "source": "국제i저널",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdkpGMGF3Mkx0ZVpGRlZyLWNlOGVENzlrVTFZSEFFdmZENUJndHFSZzdQakhxRktfRkFBblVKaktVSGdxcWZ3VjhrUlF6a0ZyMFpMVW13Qk40LS05YXAzc2pVU0FCU0E?oc=5",
+   "publishedAt": "2026-12-07T09:15:29.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경북"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "fea0917cfdfd"
+  },
+  {
+   "id": "3181d518f430",
+   "title": "\"돈 들어오는 달력\"…은행 달력 606만부 찍었지만, 올해도 '귀한 몸'",
+   "source": "데일리안",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYTJrUkJDdjJsNTA5dWg1aC1yclJPZm1BU0pmLTVaMmZmVzhZbnFWQ2JRclhNODI2a0doMnJNWmNyX1U2aFNpbEpxbFZ3ODdFSGNZRVBPLUhtZ2VzQ2hXeGx4MEhWV3JlanRaYk5QQmFQdWtMUWxlZkF0a3ZJUF9CLUQ3WmFVUHlDSjhTbkpaSFJpQmhFaHZWcGN5MXA2Q0ttQnk5UzRNR0xLYjBkWVU1V193cHk2bl9QS2lfRDNuTWc3RF8zMGxLS3ZJVW5fNUlxaWJpeU9IMndQY1ZmazVnYTRldzBIM0I3LWNoLVZQM1d0eXpiWG1WaUczRTlMREtXZThV?oc=5",
+   "publishedAt": "2026-12-07T08:51:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "40b6fcc692db",
+   "title": "'돈 들어온다'는 속설에 아침 7시부터 줄섰다…은행 달력 쟁탈전",
+   "source": "포커스타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yRmtMS2NKX0RHS2pMMi1haTZkcnVHWnEtQ2tFVTFXa3N4enA3UW1weE1laUhYMmg2TGpnS3RmWlNiUDl0T0VPS05NSTZSYlgyS0ZfREhjTHk?oc=5",
+   "publishedAt": "2026-12-07T08:40:27.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "f87ceab6a5b2"
+  },
+  {
+   "id": "bd8ebcf3a4fa",
+   "title": "\"제발 화내지 마세요\"…은행 달력 구하기 '하늘의 별 따기'",
+   "source": "센머니",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zUXF4UHNsajdHVmQxS3Y4aDBGbWhHcU1QT1FpLS1ITjZzUjNyZV80UGhaSmxQQnJqVkJNNTV0ZHlhbEFoSVpZN2NDVnBpYjBaNVZ0WkxsMklmcnFpR0tXU01DZnhpN2hMTWw5Xw?oc=5",
+   "publishedAt": "2026-12-07T08:30:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "bd8ebcf3a4fa"
+  },
+  {
    "id": "1de6023a527b",
    "title": "\"달력 없어요, 제발 화내지 마세요\"…은행 달력 600만부 찍어도 품귀",
    "source": "파이낸셜뉴스",
@@ -189,6 +343,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T08:08:35.641Z",
    "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "9e27b2593079",
+   "title": "은행 달력 606만부 제작 … 벽걸이 줄고 탁상 늘었다",
+   "source": "세이프머니",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tci1qQTBrMHZXRTFJSGxtbmJVWGdmclllYnBELVI2NkhfeXdhRVdFS0FMNkhuMmwwemxSeWhVbHVEM09ZMko3N3ZpeFJCc0xqTDJ3czZMQWtkYlVCTXdsSHBPdzd1VHlTS2ZfOFd3?oc=5",
+   "publishedAt": "2026-12-07T05:02:27.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "99a1074808ae"
   },
   {
    "id": "e3a0e10248e8",
@@ -1970,6 +2143,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "15828edc00fe"
+  },
+  {
+   "id": "206136faf05e",
+   "title": "우리금융, 무형유산 장인 이야기 담은 2027년 달력 제작",
+   "source": "더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44X3NiUF9FWnZQSTViVWtyaDNtVUd3S05mZ2Z5UG82Wngxc2tOS2FhdHZPVVRmeWpuMURqd0M5Rzk5aUVTOHlCNUo1MnRtOTJ6OFpBQ0x6S0Y?oc=5",
+   "publishedAt": "2026-11-03T08:00:00.000Z",
+   "date": "2026-11-03",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "woori"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T12:41:52.940Z",
+   "cluster": "81c9b8ee49a7"
   },
   {
    "id": "2759c71d37ee",
