@@ -1,6 +1,272 @@
 {
  "items": [
   {
+   "id": "1de6023a527b",
+   "title": "\"달력 없어요, 제발 화내지 마세요\"…은행 달력 600만부 찍어도 품귀",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMWFYUW84bU9ZcklUcXhKMGM4dXoyckdEZ1E3eTBvTFREUWdBZDhUU3FVV1NHdERwUmMxX0NiZXhMYXhJLTVhWmVVcnJDWGUxNk4tNEJreUNUdw?oc=5",
+   "publishedAt": "2026-12-07T07:37:08.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "f87ceab6a5b2",
+   "title": "재물운이 들어온다는 속설에 은행 달력 품귀현상 [포토뉴스]",
+   "source": "경기일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JbTI2eW9QOW9PWmU4bTJxSkQwQnR1Vkg2b3IzLVBHcFhSbWhwelR6cm1hUGlKRERlZTZLRFBGOVBaQ0hJcDZzZWxSZUExYU9XZkE2ZHFBcFJuTEU?oc=5",
+   "publishedAt": "2026-12-07T06:56:14.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "f87ceab6a5b2"
+  },
+  {
+   "id": "f328280a6b8c",
+   "title": "‘재물운’ 속설에 은행 달력 오픈런…‘슬쩍’하는 고객에 골머리",
+   "source": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45QzB0d04yY2JfaGR6S2otV25fQUFucmdYMGstTTNkMXQzZ3ZRVmFjLWF1TE40MGFab3FMTDk1bURlWjM2Z1FGNzRhOVMzMXdWZlpCWGpwWjlIeDBUemx5V2tSTlRXTU51bk4wUy1KcklCZUZCeFHSAWZBVV95cUxNYzkzNU5hZWE2SHRBamZHZ01iZU91OWZIWEdFeUpwcjJ3VV85R2p6V3kwYTV6X0dIYmRoMHd4Qk94UlowbnVvTzdrUGVndU80ODM1SU4zUmNfWUZlZ2RMUlU3Y0hBMHc?oc=5",
+   "publishedAt": "2026-12-07T06:24:01.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "f328280a6b8c"
+  },
+  {
+   "id": "9590781200e0",
+   "title": "“주고도 욕 먹는다”…은행 달력 오픈런에 지점에 걸어둔 달력 떼가기도",
+   "source": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jOTM1TmFlYTZIdEFqZkdnTWJlT3U5ZkhYR0V5SnByMndVXzlHanpXeTBhNXpfR0hiZGgwd3hCT3hSWjBudW9PN2tQZWd1TzQ4MzVJTjNSY19ZRmVnZExSVTdjSEEwd9IBZkFVX3lxTE1jOTM1TmFlYTZIdEFqZkdnTWJlT3U5ZkhYR0V5SnByMndVXzlHanpXeTBhNXpfR0hiZGgwd3hCT3hSWjBudW9PN2tQZWd1TzQ4MzVJTjNSY19ZRmVnZExSVTdjSEEwdw?oc=5",
+   "publishedAt": "2026-12-07T06:24:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "9590781200e0"
+  },
+  {
+   "id": "3a7de6e85940",
+   "title": "시중 은행 달력 606만부 찍어도 왜 모자랄까?...\"돈 들어온다는 인식 높아\" |",
+   "source": "중앙뉴스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVkVzQ1lTNUU2VnZnUE5SRnk5MElLUGMzRktUb2w5d3djczk5Mm4ydFhaTndweFFfV2RkaHdOM182cXJIU3JWOER2QTJ5WmFCZzZZUXBqRnVNWW91dzg0UFRZQl8yY01rY2prYjdLSm4?oc=5",
+   "publishedAt": "2026-12-07T06:01:25.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "725377d0ed48",
+   "title": "\"달력 없어요\"…은행 출입문에 담긴 간절함",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xcDJzUGM1QV9LdnBYMFUyWnV4a2RjUmw5aG1jNnBFYjd3TmJ6b2c3b3dOQU1WYmlVWDBFX0YtTUZ0TFR1eFo3NGtiNA?oc=5",
+   "publishedAt": "2026-12-07T05:57:19.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "725377d0ed48"
+  },
+  {
+   "id": "3f278e37996a",
+   "title": "[뉴스핫픽] “단골도 못 받아요?“…’귀하신 몸’ 은행 달력",
+   "source": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TblZORjRlak1ZWVlDM3hwOFZMbDNZMGhidkRFNUJOeUNhWVI3dWJIcC02dWZkWmp5TW9WTFdiU1pfb3N3Q3JReE13Q2I3OEtsS1dCbGdjX3J3cWxQalhCWTZka3hkVWs?oc=5",
+   "publishedAt": "2026-12-07T05:42:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "3f278e37996a"
+  },
+  {
+   "id": "904a2cb569f0",
+   "title": "\"달력 하나 없나요\" 은행마다 줄 선다…올해도 '달력 대란' |",
+   "source": "데일리굿뉴스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWTViZlhxOHMzdWxNNkFkd0xMcnlpVndNbkN2R1ExbDNsc1k0U1ktNGp6Y2hiN3BsclZJUWVBR0dDandQLXJFblNHclBoR05sVVVGSlNTQWFBTmJHZDZVZGFWYXJ3bGZPTTB5eGo0dGw?oc=5",
+   "publishedAt": "2026-12-07T05:33:49.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "904a2cb569f0"
+  },
+  {
+   "id": "6e478863bee3",
+   "title": "606만부 찍어도 부족… 은행 달력 품귀 현상 지속",
+   "source": "천지일보",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NNVQycGVHN2ZYdzFvbTQ4emlBemE5VnNWdGkxQzRmTEFYR0NFUDl2QWdhdUJnUmlNc1V3LW0xU0ZJSGpOUWo2QkN1Sm05MWxfYTVPZUhQRWNGWmozNnRmbkZHRnVXaENadGc?oc=5",
+   "publishedAt": "2026-12-07T05:33:19.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "133dc4e79e63",
+   "title": "5대 은행 새해 달력 606만부 제작…물량 늘려도 품귀 여전",
+   "source": "알파경제",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRExEWjhaMnByT2FvRlBCdFM2b05PMTh2WlF6YzNyOWVzTlZVUFp4dEcxZWJZUGNfbjAzQnIzX1Z2QjViYmdJVWJkYlNaU3E1QjQ0X3pRaXlzZnFlZG5RZ0VMbGRVaGZ5UjJfcXVn?oc=5",
+   "publishedAt": "2026-12-07T05:05:44.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "e3a0e10248e8",
+   "title": "5대 은행 새해 달력 606만부…탁상 늘렸지만 품귀 여전",
+   "source": "세이프머니",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tci1qQTBrMHZXRTFJSGxtbmJVWGdmclllYnBELVI2NkhfeXdhRVdFS0FMNkhuMmwwemxSeWhVbHVEM09ZMko3N3ZpeFJCc0xqTDJ3czZMQWtkYlVCTXdsSHBPdzd1VHlTS2ZfOFd3?oc=5",
+   "publishedAt": "2026-12-07T05:02:27.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "4bae22545558",
+   "title": "걸어두면 돈 들어온다?…올해도 은행 달력 ‘품귀’",
+   "source": "뉴스경남",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wcFpfV3RTMUlEcFNJeUZlcDVDdDUxVG1oQkpDNVhvTGwwU2cyNjcwQnd0cVVZaWZuQ0gzSXlMbTM1T3BMd3F3Wk93MW5jMmR6Rl83d0lfc0JTNlNxMVBjcm9XSkdqcnNR?oc=5",
+   "publishedAt": "2026-12-07T04:32:41.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "017add34e6b8"
+  },
+  {
+   "id": "38628da4b44c",
+   "title": "은행이 공짜로 나눠주는 달력인데… 급기야 ‘이런 일’까지 벌어지고 있다",
+   "source": "위키트리",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMREJVU2IxZVpyUFlFdTdTbzlHNEVaeVhzNF95M1l2Yi1sUXVWcTRvdHlzeWRISlJBRmxYb1BHX0pJZWxPOWJYdjE3aXA4ejVyM0RPY3Rn?oc=5",
+   "publishedAt": "2026-12-07T04:10:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "38628da4b44c"
+  },
+  {
+   "id": "23ec4cd531e2",
+   "title": "5대 은행 달력 606만 부 찍었는데…올해도 반복되는 연말 '달력 품귀'",
+   "source": "https://www.2news.co.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iM2EwcTBzNUdrLXVRM2RJWWhvSENVdHl2V2g0WFV6WEEwNTFzbGJPbEZxZ2UtWHFEWXk2S0ZLQ0UwcmFudklhTmx5djl4YUdncWVqRXpoOWI5dWdHXzVEcGREaHBOZ2dD?oc=5",
+   "publishedAt": "2026-12-07T04:07:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
    "id": "a2cffe213f4c",
    "title": "\"달력 없어요, 제발 화내지 마세요\"…600만 부 찍어도 '은행 달력 순례'",
    "source": "뉴스1",
@@ -56,6 +322,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T03:00:37.912Z",
    "cluster": "4f9d03405c98"
+  },
+  {
+   "id": "017add34e6b8",
+   "title": "“집에 걸어 두면 돈 들어온다”…올해도 못구해 안달, 은행 달력 ‘품귀’",
+   "source": "경기일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vdzdjaTJnaTVXWk9hNnBxQmpmX0hrdUh4aTlhSkI1WTlGbzlWdHBqTnJGcjR2VVNqMUdmM1JjTThacUROd0dTSmNOM191YkI4akVoUzZyZmVXVFk?oc=5",
+   "publishedAt": "2026-12-07T02:01:27.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-07T08:08:35.641Z",
+   "cluster": "017add34e6b8"
   },
   {
    "id": "c4c5c80fc38b",
