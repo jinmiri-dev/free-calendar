@@ -291,3 +291,15 @@ test('mergeItems, clusterItems: 시각이 같은 글이 섞여 들어와도 결�
   const run = (list) => clusterItems(mergeItems([], list, '2026-12-07T00:00:00.000Z', 120).items);
   assert.deepEqual(run(a), run(b));
 });
+
+test('공유 미리보기: 카카오톡 등에 붙였을 때 쓸 제목, 설명, 그림이 있다', () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const og = (name) => html.match(new RegExp(`<meta property="og:${name}" content="([^"]+)"`))?.[1];
+  assert.ok(og('title'));
+  assert.ok(og('description'));
+  assert.equal(og('url'), 'https://jinmiri-dev.github.io/free-calendar/');
+  const image = og('image');
+  assert.ok(image.startsWith(og('url')), '그림 주소는 사이트 주소로 시작하는 전체 주소여야 한다');
+  const png = readFileSync(new URL(`../${image.slice(og('url').length)}`, import.meta.url));
+  assert.equal(png.subarray(1, 4).toString(), 'PNG');
+});
