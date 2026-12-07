@@ -19,6 +19,17 @@ GitHub Actions 가 두 시간마다 `scripts/update.mjs` 를 돌립니다.
 - `data/institutions.json`: 기관 목록, 검색어, 지역 낱말, 알림 대상(`alerts.watch`, `alerts.regions`).
 - `data/manual.json`: 원문을 읽고 확인한 일정과 사실. 날짜가 있으면 달력과 캘린더 구독에 들어갑니다.
 
+## 사이트 안 제보 켜기 (Firebase)
+
+방문자가 로그인 없이 "어느 지점에 달력이 있었다"를 올리는 기능입니다. 제보는 Firestore 에 쌓이고, 사이트가 1분마다 다시 읽습니다. 설정 전에는 제보 버튼이 GitHub 이슈 양식으로 넘어갑니다.
+
+1. https://console.firebase.google.com 에서 프로젝트를 만듭니다(Google 애널리틱스는 꺼도 됩니다).
+2. 빌드 > Firestore Database 에서 데이터베이스를 만듭니다. 위치는 서울(asia-northeast3), 모드는 프로덕션.
+3. 규칙 탭에 이 저장소의 `firestore.rules` 내용을 붙여 넣고 게시합니다. 누구나 읽고 새 글을 올릴 수 있지만 고치거나 지울 수는 없는 규칙입니다.
+4. `data/institutions.json` 의 `firebase.projectId` 에 프로젝트 ID 를 넣습니다. `apiKey` 는 비워 둬도 됩니다.
+
+이상한 제보는 Firebase 콘솔의 Firestore > reports 에서 그 문서를 지우면 사이트에서도 사라집니다. 링크, 전화번호, 욕설이 든 글은 올릴 때와 보여 줄 때 두 번 걸러집니다. 부산 지역 제보가 새로 올라오면 다음 수집 때 알림 글에 함께 실립니다.
+
 ## 네이버 블로그·카페 글 켜기
 
 네이버는 검색 화면 수집을 막고 있어 공식 검색 API 로만 받습니다.

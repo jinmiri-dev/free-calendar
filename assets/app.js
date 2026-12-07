@@ -1,5 +1,7 @@
 // 무료달력 화면. data/*.json 을 읽어 달력, 고른 날의 소식, 기관별 현황을 그린다.
 
+import { validateReport, newId, firestoreUrl, commitBody, recentQuery, fromQueryResponse } from './reports.js';
+
 const KIND_LABEL = {
   period: '기간 이벤트', deadline: '응모 마감', schedule: '배부 시작', start: '배부 소식', soldout: '품귀·소진', got: '받았다는 글', info: '소식',
   have: '있음 제보', out: '소진 제보', notyet: '배부 전 제보', cond: '조건부 제보',
@@ -82,7 +84,7 @@ const schedules = (manualJson?.schedules || []).filter((s) => INST.has(s.institu
 const lastVisit = store.get('lastVisit', null);
 
 // 달력에 올릴 한 줄 한 줄.
-const entries = [];
+let entries = [];
 for (const s of schedules) {
   const base = { type: 'schedule', inst: s.institution, title: s.title || `${INST.get(s.institution).short} 달력 배부 시작`, note: s.note, source: s.sourceName, url: s.sourceUrl, regions: s.region ? [s.region] : [], districts: [], end: s.endDate, cluster: `sch-${s.id}` };
   if (s.startDate) entries.push({ ...base, key: `sch-${s.id}`, kind: s.event ? 'period' : 'schedule', date: s.startDate });
@@ -105,9 +107,55 @@ for (const r of reportsJson?.reports || []) {
   entries.push({
     type: 'report', key: `rep-${r.id}`, kind: r.status, inst: r.institution, date: r.date,
     title: [r.sido, r.district, r.branch].filter(Boolean).join(' ') || '지점 미기재', note: r.note, url: r.url,
-    sido: r.sido, district: r.district, regions: [], districts: [], cluster: `rep-${r.id}`,
+    sido: r.sido, district: r.district, regions: [], districts: [], cluster: `rep-${r.id}`, createdAt: r.createdAt,
     isNew: Boolean(lastVisit && r.createdAt > lastVisit),
   });
+}
+
+// 사이트에서 바로 올린 제보(Firestore). 설정이 없으면 GitHub 이슈 제보로 넘긴다.
+const FB = config.firebase?.projectId ? config.firebase : null;
+const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+const REPORT_INSTS = config.institutions.filter((i) => i.id !== 'common');
+const REPORT_INST_IDS = REPORT_INSTS.map((i) => i.id);
+const baseEntries = entries;
+let liveKey = '';
+let liveFailed = false;
+
+const liveEntry = (r) => ({
+  type: 'report', key: `live-${r.id}`, kind: r.status, inst: r.institution, date: r.date,
+  title: [r.sido, r.district, r.branch].filter(Boolean).join(' '), note: r.note, url: null,
+  sido: r.sido, district: r.district, regions: [], districts: [], cluster: `live-${r.id}`, createdAt: r.createdAt,
+  isNew: Boolean(lastVisit && r.createdAt > lastVisit),
+});
+
+// 새 제보가 있으면 true 를 돌려준다.
+async function refreshLive() {
+  if (!FB) return false;
+  try {
+    const since = new Date(Date.now() - 14 * 86400000).toISOString();
+    const res = await fetch(firestoreUrl(FB, ':runQuery', LOCAL), {
+      method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(recentQuery(since)),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    const reports = fromQueryResponse(await res.json(), REPORT_INST_IDS);
+    const key = reports.map((r) => r.id).join(',');
+    if (key === liveKey && !liveFailed) return false;
+    liveKey = key;
+    liveFailed = false;
+    entries = [...baseEntries, ...reports.map(liveEntry)];
+  } catch {
+    if (liveFailed) return false;
+    liveFailed = true;
+  }
+  return true;
+}
+
+function ago(iso) {
+  const min = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  if (min < 1) return '방금';
+  if (min < 60) return `${min}분 전`;
+  if (min < 60 * 24) return `${Math.round(min / 60)}시간 전`;
+  return `${Math.round(min / 1440)}일 전`;
 }
 
 const state = {
@@ -248,7 +296,7 @@ function entryNode(e) {
     else if (e.end && e.kind !== 'deadline') meta.push(`${md(e.end)}까지`);
     if (e.source) meta.push(`출처 ${e.source}`);
   } else {
-    meta.push('방문자 제보');
+    meta.push(e.createdAt ? `방문자 제보 · ${ago(e.createdAt)}` : '방문자 제보');
   }
   return h('div', { class: 'entry' },
     h('span', { class: 'title' },
@@ -362,7 +410,7 @@ function renderStatus() {
         h('div', { class: `s-badge ${tone}` }, text),
         detail,
         h('div', { class: 's-actions' },
-          link(reportUrl(inst), '제보', { class: 'btn', 'aria-label': `${inst.name} 제보하기` }),
+          h('button', { type: 'button', class: 'btn', 'aria-label': `${inst.name} 제보하기`, onclick: () => openReport(inst) }, '제보'),
           h('a', { class: 'btn', href: feedUrl(inst.id, 'webcal'), 'aria-label': `${inst.name} 캘린더 구독` }, '구독'))) };
     });
   rows.sort((a, b) => b.score - a.score);
@@ -391,9 +439,11 @@ function renderAlarm() {
       h('p', {}, `${watch}, 그리고 ${config.alerts.regions.join('·')} 지역의 새 배부 소식이 잡히면 GitHub 저장소에 알림 글이 올라갑니다. 저장소를 Watch 로 지켜보면 메일과 GitHub 앱 푸시로 받습니다.`),
       h('div', { class: 'row' }, link(`https://github.com/${config.repo}/issues?q=label%3A%EC%95%8C%EB%A6%BC`, '알림 글 보기', { class: 'btn' }))),
     h('div', { class: 'card' },
-      h('h3', {}, '다녀온 지점 제보하기'),
-      h('p', {}, '어느 지점에 달력이 있었는지, 다 떨어졌는지 알려 주시면 달력과 기관별 현황에 바로 반영됩니다. GitHub 계정이 필요합니다.'),
-      h('div', { class: 'row' }, link(reportUrl(null), '제보 쓰기', { class: 'btn primary' }))),
+      h('h3', {}, '다녀온 곳 알리기'),
+      h('p', {}, FB
+        ? '어느 지점에 달력이 있었는지, 다 떨어졌는지 알려 주세요. 로그인 없이 올리고, 달력과 기관별 현황에 바로 반영됩니다.'
+        : '어느 지점에 달력이 있었는지, 다 떨어졌는지 알려 주시면 달력과 기관별 현황에 반영됩니다. 지금은 GitHub 계정이 필요합니다.'),
+      h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary', onclick: () => openReport(null) }, '제보 쓰기'))),
   );
 }
 
@@ -413,12 +463,119 @@ function renderMeta() {
   );
 }
 
+/* ---------- 방문자 제보 ---------- */
+
+function renderRecent() {
+  const list = entries.filter((e) => e.type === 'report' && visible(e))
+    .sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1)).slice(0, 8);
+  const rows = list.map((e) => h('li', {},
+    h('span', { class: `tag${GOOD.has(e.kind) ? ' good' : BAD.has(e.kind) ? ' bad' : ''}` }, KIND_LABEL[e.kind].replace(' 제보', '')),
+    h('strong', {}, INST.get(e.inst).short), ` ${e.title}`,
+    h('span', { class: 'meta' }, [e.note, `${md(e.date)} 다녀옴`, e.createdAt && ago(e.createdAt)].filter(Boolean).join(' · '))));
+  const empty = liveFailed
+    ? '제보를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.'
+    : '아직 올라온 제보가 없습니다. 다녀오신 곳이 있다면 첫 제보를 남겨 주세요.';
+  $('#recent-list').replaceChildren(...(rows.length ? rows : [h('li', { class: 'empty' }, empty)]));
+}
+
+const dialog = $('#report-dialog');
+const form = $('#report-form');
+const formError = $('#report-error');
+
+// 무엇이 틀렸는지 보여 주고, 고칠 칸으로 데려간다.
+function showFormError(text, field) {
+  formError.textContent = text;
+  formError.hidden = !text;
+  if (!text) return;
+  formError.scrollIntoView({ block: 'nearest' });
+  const target = field && form.elements[field];
+  (target instanceof RadioNodeList ? target[0] : target)?.focus();
+}
+
+function fillDistricts() {
+  const list = config.districts[form.elements.sido.value] || [];
+  $('#district-list').replaceChildren(...list.map((d) => h('option', { value: d.name })));
+}
+
+function openReport(inst, date) {
+  if (!FB) {
+    window.open(reportUrl(inst), '_blank', 'noopener');
+    return;
+  }
+  const el = form.elements;
+  if (!el.institution.options.length) {
+    el.institution.replaceChildren(h('option', { value: '' }, '고르세요'), ...REPORT_INSTS.map((i) => h('option', { value: i.id }, i.name)));
+    el.sido.replaceChildren(h('option', { value: '' }, '고르세요'), ...config.regions.map((r) => h('option', { value: r.name }, r.name)));
+    el.date.min = addDays(TODAY, -7);
+    el.date.max = TODAY;
+  }
+  const onlyPick = state.selected.size === 1 ? [...state.selected][0] : '';
+  const pick = inst?.id || onlyPick;
+  // 쓰다 만 내용이 있으면 덮어쓰지 않는다.
+  if (pick && REPORT_INST_IDS.includes(pick) && (inst || !el.institution.value)) el.institution.value = pick;
+  if (state.sido && !el.sido.value) {
+    el.sido.value = state.sido;
+    if (state.district && !el.district.value) el.district.value = state.district;
+  }
+  el.date.value = date && date <= TODAY && date >= addDays(TODAY, -7) ? date : TODAY;
+  fillDistricts();
+  showFormError('');
+  dialog.showModal();
+}
+
+function toast(text) {
+  const el = $('#toast');
+  el.textContent = text;
+  el.hidden = false;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => { el.hidden = true; }, 5000);
+}
+
+form.elements.sido.addEventListener('change', fillDistricts);
+$('#report-cancel').addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', (ev) => { if (ev.target === dialog) dialog.close(); });
+form.addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const checked = validateReport(Object.fromEntries(new FormData(form)), REPORT_INST_IDS, config.regions.map((r) => r.name), TODAY);
+  if (!checked.ok) return showFormError(checked.error, checked.field);
+  if (Date.now() - store.get('lastPost', 0) < 20000) return showFormError('방금 올리셨습니다. 20초 뒤에 다시 올려 주세요.');
+  const send = $('#report-send');
+  send.disabled = true;
+  send.textContent = '올리는 중';
+  showFormError('');
+  try {
+    const res = await fetch(firestoreUrl(FB, ':commit', LOCAL), {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(commitBody(FB.projectId, newId(), checked.report)),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    store.set('lastPost', Date.now());
+    dialog.close();
+    form.elements.branch.value = '';
+    form.elements.note.value = '';
+    for (const radio of form.querySelectorAll('[name="status"]')) radio.checked = false;
+    state.day = checked.report.date;
+    state.month = state.day.slice(0, 7);
+    toast('올렸습니다. 알려 주셔서 고맙습니다.');
+    await refreshLive();
+    render();
+  } catch {
+    showFormError('올리지 못했습니다. 적은 내용은 그대로 있으니 인터넷 연결을 확인하고 다시 눌러 주세요.');
+  } finally {
+    send.disabled = false;
+    send.textContent = '올리기';
+  }
+  return undefined;
+});
+$('#report-open').addEventListener('click', () => openReport(null, state.day));
+
 function render() {
   const shown = entries.filter(visible);
   renderFilters();
   renderNow();
   renderCalendar(shown);
   renderDay(shown);
+  renderRecent();
   renderStatus();
   renderMeta();
 }
@@ -446,4 +603,8 @@ $('#today').addEventListener('click', () => { state.month = TODAY.slice(0, 7); s
 
 render();
 renderAlarm();
+const pullLive = async () => { if (!document.hidden && await refreshLive()) render(); };
+pullLive();
+setInterval(pullLive, 60000);
+document.addEventListener('visibilitychange', pullLive);
 store.set('lastVisit', new Date().toISOString());

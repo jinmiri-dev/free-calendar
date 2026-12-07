@@ -67,6 +67,14 @@
     <aside class="day" id="day" aria-live="polite" aria-label="고른 날의 소식"></aside>
   </main>
 
+  <section class="recent" aria-labelledby="recent-title">
+    <div class="sec-head">
+      <h2 id="recent-title">방금 올라온 제보</h2>
+      <button type="button" class="btn primary" id="report-open">다녀온 곳 알리기</button>
+    </div>
+    <ul class="recent-list" id="recent-list"></ul>
+  </section>
+
   <section class="status" aria-labelledby="status-title">
     <h2 id="status-title">기관별 현황</h2>
     <ul class="status-list" id="status-list"></ul>
@@ -79,6 +87,35 @@
 
   <footer class="foot" id="foot"></footer>
 </div>
+
+<dialog class="report" id="report-dialog" aria-labelledby="report-title">
+  <form id="report-form" novalidate>
+    <h2 id="report-title">다녀온 곳 알리기</h2>
+    <p class="hint">로그인 없이 올립니다. 이름이나 전화번호 같은 개인정보는 적지 마세요.</p>
+    <label class="field"><span>기관</span><select name="institution"></select></label>
+    <div class="two">
+      <label class="field"><span>시·도</span><select name="sido"></select></label>
+      <label class="field"><span>구·군 (선택)</span><input name="district" list="district-list" maxlength="20" autocomplete="off" placeholder="예) 부산진구"></label>
+    </div>
+    <datalist id="district-list"></datalist>
+    <label class="field"><span>지점이나 장소 이름</span><input name="branch" maxlength="40" autocomplete="off" placeholder="예) 서면지점"></label>
+    <fieldset class="choices">
+      <legend>달력이 있었나요</legend>
+      <label><input type="radio" name="status" value="have"><span>있었어요</span></label>
+      <label><input type="radio" name="status" value="out"><span>다 떨어짐</span></label>
+      <label><input type="radio" name="status" value="notyet"><span>배부 전</span></label>
+      <label><input type="radio" name="status" value="cond"><span>조건 있음</span></label>
+    </fieldset>
+    <label class="field"><span>확인한 날짜</span><input type="date" name="date"></label>
+    <label class="field"><span>메모 (선택, 100자)</span><input name="note" maxlength="100" autocomplete="off" placeholder="예) 통장 있어야 줌, 1인 1부"></label>
+    <p class="form-error" id="report-error" role="alert" hidden></p>
+    <div class="form-actions">
+      <button type="button" class="btn" id="report-cancel">닫기</button>
+      <button type="submit" class="btn primary" id="report-send">올리기</button>
+    </div>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <noscript><p class="wrap">이 사이트는 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
 <script type="module" src="assets/app.js"></script>

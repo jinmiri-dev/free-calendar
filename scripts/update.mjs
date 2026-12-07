@@ -4,7 +4,9 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import {
   parseRss, parseNaver, parseDcSearch, toItem, mergeItems, clusterItems, toReport, buildIcs, pickAlerts, kstDate,
+  pickReportAlerts,
 } from './lib/core.mjs';
+import { firestoreUrl, recentQuery, fromQueryResponse } from '../assets/reports.js';
 
 const ROOT = new URL('..', import.meta.url);
 const OFFLINE = process.argv.includes('--offline');
@@ -168,11 +170,27 @@ async function writeFeeds(config, items, schedules) {
   return events.length;
 }
 
-const KIND_LABEL = { start: '배부 소식', soldout: '품귀 소식', info: '소식' };
+const KIND_LABEL = { start: '배부 소식', soldout: '품귀 소식', got: '받았다는 글', info: '소식' };
+const REPORT_LABEL_TEXT = { have: '달력 있음', out: '소진', cond: '조건부 배부', notyet: '배부 전' };
+
+// 사이트에서 올린 제보(Firestore)를 읽는다. 설정이 없으면 빈 목록.
+async function collectLiveReports(config) {
+  if (!config.firebase?.projectId) return [];
+  const since = new Date(Date.parse(now) - 3 * 86400 * 1000).toISOString();
+  const res = await fetch(firestoreUrl(config.firebase, ':runQuery'), {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'user-agent': UA },
+    body: JSON.stringify(recentQuery(since)),
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) throw new Error(`Firestore ${res.status}`);
+  const ids = config.institutions.filter((i) => i.id !== 'common').map((i) => i.id);
+  return fromQueryResponse(await res.json(), ids);
+}
 const mdSafe = (s) => s.replace(/[@`\[\]<>]/g, ' ').replace(/\s+/g, ' ').trim();
 
 // 저장소에 "알림" 이슈를 하루 한 건 만든다. GitHub 가 저장소 주인에게 메일과 앱 푸시를 보낸다.
-async function sendAlerts(repo, config, picked, isSeasonStart) {
+async function sendAlerts(repo, config, picked, liveAlerts, isSeasonStart) {
   const open = await github(`/repos/${repo}/issues?labels=${encodeURIComponent(ALERT_LABEL)}&state=open&per_page=50`);
   const weekAgo = new Date(Date.parse(now) - 7 * 86400 * 1000).toISOString();
   for (const issue of open.filter((i) => i.created_at < weekAgo)) {
@@ -180,10 +198,16 @@ async function sendAlerts(repo, config, picked, isSeasonStart) {
   }
   const title = `[알림] ${today} 무료달력 새 소식`;
   const todays = open.find((i) => i.title === title);
-  const lines = picked.slice(0, 15).map((i) => {
-    const names = i.institutions.map((id) => instOf(config, id).short).join('·');
-    return `- **${names} ${KIND_LABEL[i.kind]}** [${mdSafe(i.title)}](${i.url}) (${mdSafe(i.source)})`;
-  });
+  const lines = [
+    ...liveAlerts.slice(0, 15).map((r) => {
+      const where = mdSafe([r.sido, r.district, r.branch].filter(Boolean).join(' '));
+      return `- **${instOf(config, r.institution).short} ${REPORT_LABEL_TEXT[r.status]}** ${where}${r.note ? ` (${mdSafe(r.note)})` : ''} · 방문자 제보`;
+    }),
+    ...picked.slice(0, 15).map((i) => {
+      const names = i.institutions.map((id) => instOf(config, id).short).join('·');
+      return `- **${names} ${KIND_LABEL[i.kind]}** [${mdSafe(i.title)}](${i.url}) (${mdSafe(i.source)})`;
+    }),
+  ];
   if (isSeasonStart && !todays) lines.unshift('- **달력 시즌이 시작됐습니다.** 은행과 우체국이 새해 달력을 나눠 주기 시작하는 때입니다.');
   if (!lines.length) return 0;
   const body = `${lines.join('\n')}\n\n달력으로 보기: ${siteUrl(repo)}`;
@@ -239,7 +263,13 @@ if (process.env.ALERTS === '1' && process.env.GITHUB_TOKEN && !OFFLINE) {
   const picked = previous.length ? pickAlerts(added, config.alerts) : [];
   const isSeasonStart = today.slice(5) === config.alerts.seasonStart;
   try {
-    const sent = await sendAlerts(repo, config, picked, isSeasonStart);
+    // 지난번에 어디까지 알렸는지 적어 두고, 그 뒤에 올라온 제보만 알린다.
+    const state = await readJson('data/state.json', { reportCursor: now });
+    const live = await collectLiveReports(config);
+    const liveAlerts = pickReportAlerts(live, config.alerts, state.reportCursor);
+    const newest = live.reduce((max, r) => (r.createdAt > max ? r.createdAt : max), state.reportCursor);
+    await writeJson('data/state.json', { reportCursor: newest });
+    const sent = await sendAlerts(repo, config, picked, liveAlerts, isSeasonStart);
     console.log(`알림 ${sent}건`);
   } catch (e) {
     console.warn(`알림 실패: ${e.message}`);

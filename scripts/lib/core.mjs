@@ -257,6 +257,11 @@ export function pickAlerts(added, alerts) {
   });
 }
 
+// 사이트에 올라온 제보 가운데, 지난번 확인(cursor) 뒤에 올라온 내 지역 것만 고른다.
+export function pickReportAlerts(reports, alerts, cursor) {
+  return reports.filter((r) => r.createdAt > cursor && r.status !== 'notyet' && alerts.regions.includes(r.sido));
+}
+
 export function parseIssueBody(body) {
   const fields = {};
   const parts = (body || '').split(/^###\s+(.+)$/m);

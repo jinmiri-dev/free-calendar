@@ -190,3 +190,36 @@ details.same li { padding: 4px 0 4px 16px; }
 @media (prefers-reduced-motion: no-preference) {
   .cell, .chip, .btn { transition: background-color 0.12s, box-shadow 0.12s; }
 }
+
+/* 방문자 제보 */
+.recent { margin-bottom: 40px; }
+.sec-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.recent-list { margin-top: 16px; border-top: 2px solid var(--ink); }
+.recent-list li { padding: 16px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.recent-list li.empty { color: var(--muted); }
+.recent-list .meta { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
+
+dialog.report { width: min(480px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 24px; border: 2px solid var(--ink); border-radius: var(--radius); background: var(--surface); color: var(--ink); }
+dialog.report::backdrop { background: rgba(0, 0, 0, 0.5); }
+#report-form { display: grid; gap: 16px; }
+#report-form .hint { font-size: 14px; color: var(--muted); }
+#report-form input:not([type="radio"]) { min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: inherit; width: 100%; }
+#report-form select { width: 100%; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.choices { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.choices legend { font-size: 14px; color: var(--muted); padding: 0; margin-bottom: 4px; }
+.choices label { position: relative; }
+.choices input { position: absolute; opacity: 0; inset: 0; }
+.choices span { min-height: 44px; display: grid; place-items: center; border: 1px solid var(--ink); border-radius: var(--radius); cursor: pointer; }
+.choices input:checked + span { background: var(--ink); color: var(--paper); font-weight: 700; }
+.choices input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
+.form-error { padding: 8px 16px; border-left: 4px solid var(--red); background: var(--red-soft); font-size: 14px; }
+.form-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.btn:disabled { opacity: 0.6; cursor: progress; }
+.toast { position: fixed; left: 16px; right: 16px; bottom: 24px; margin: 0 auto; width: fit-content; z-index: 20; padding: 16px 24px; background: var(--ink); color: var(--paper); border-radius: var(--radius); }
+
+@media (max-width: 480px) {
+  dialog.report { padding: 16px; }
+  .two { grid-template-columns: 1fr; }
+  .form-actions .btn { flex: 1; justify-content: center; }
+}

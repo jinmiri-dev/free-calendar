@@ -1,0 +1,27 @@
+rules_version = '2';
+
+// 무료달력 방문자 제보. 누구나 읽고 새 글을 올릴 수 있지만, 고치거나 지울 수는 없다.
+// 지우기는 저장소 주인이 Firebase 콘솔에서 한다.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /reports/{id} {
+      allow get: if true;
+      allow list: if request.query.limit <= 300;
+      allow create: if isReport(request.resource.data);
+      allow update, delete: if false;
+    }
+
+    function isReport(d) {
+      return d.keys().hasOnly(['institution', 'sido', 'district', 'branch', 'status', 'date', 'note', 'createdAt'])
+        && d.keys().hasAll(['institution', 'sido', 'district', 'branch', 'status', 'date', 'note', 'createdAt'])
+        && d.institution is string && d.institution.matches('^[a-z]{2,12}$')
+        && d.sido is string && d.sido.size() >= 2 && d.sido.size() <= 4
+        && d.district is string && d.district.size() <= 20
+        && d.branch is string && d.branch.size() >= 1 && d.branch.size() <= 40
+        && d.status in ['have', 'out', 'notyet', 'cond']
+        && d.date is string && d.date.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && d.note is string && d.note.size() <= 100
+        && d.createdAt == request.time;
+    }
+  }
+}
