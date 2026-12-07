@@ -30,12 +30,11 @@ GitHub Actions 가 두 시간마다 `scripts/update.mjs` 를 돌립니다.
 
 이상한 제보는 Firebase 콘솔의 Firestore > reports 에서 그 문서를 지우면 사이트에서도 사라집니다. 링크, 전화번호, 욕설이 든 글은 올릴 때와 보여 줄 때 두 번 걸러집니다. 부산 지역 제보가 새로 올라오면 다음 수집 때 알림 글에 함께 실립니다.
 
-## 네이버 블로그·카페 글 켜기
+## 네이버 블로그·카페 글 (꺼 둠)
 
-네이버는 검색 화면 수집을 막고 있어 공식 검색 API 로만 받습니다.
+네이버는 검색 화면 수집을 막고 있어 공식 검색 API 로만 받을 수 있습니다. 2026년 12월에 확인해 보니 검색 API 가 네이버 클라우드의 NAVER API HUB 로 옮겨 갔고, "한시적 무료"이며 콘솔을 쓰려면 결제수단을 등록해야 하는 것으로 보여 켜지 않았습니다.
 
-1. https://developers.naver.com/apps 에서 애플리케이션을 등록하고 "검색" API 를 고릅니다.
-2. 저장소 Settings > Secrets and variables > Actions 에 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 을 넣습니다.
+나중에 켜려면 `scripts/update.mjs` 의 `collectNaver` 를 새 주소(`https://naverapihub.apigw.ntruss.com/search/v1/blog`)와 새 헤더(`X-NCP-APIGW-API-KEY-ID`, `X-NCP-APIGW-API-KEY`)에 맞게 고쳐야 합니다. 지금 코드는 예전 개발자 센터 주소를 부르므로 새 키로는 동작하지 않습니다. 약관의 보관 기간 조항도 먼저 확인해야 합니다.
 
 당근은 자동 수집을 명시적으로 막고 있어 넣지 않았습니다.
 
