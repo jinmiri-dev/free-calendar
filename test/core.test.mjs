@@ -246,3 +246,12 @@ test('clusterItems: 받아쓴 기사는 먼저 나온 글로 묶고, 다른 소�
   assert.equal(cluster(c), c.id);
   assert.equal(cluster(d), d.id, '한 달 뒤 글은 새 묶음');
 });
+
+test('mergeItems, clusterItems: 시각이 같은 글이 섞여 들어와도 결과가 같다', () => {
+  const at = '2026-12-06T08:00:00.000Z';
+  const mk = (title) => toItem({ title, source: 's', url: 'https://a', publishedAt: at }, config, 'google-news');
+  const a = [mk('은행 달력 606만부 찍어도 품귀'), mk('606만부 찍고도 품귀, 은행 달력 대란'), mk('우리은행 달력 배부 시작'), mk('하나은행 달력 증정 행사')];
+  const b = [a[3], a[1], a[0], a[2]];
+  const run = (list) => clusterItems(mergeItems([], list, '2026-12-07T00:00:00.000Z', 120).items);
+  assert.deepEqual(run(a), run(b));
+});

@@ -200,6 +200,11 @@ export function toItem(raw, config, via) {
   };
 }
 
+// 구글 뉴스는 날짜만 같고 시각이 똑같은 글이 많다. 순서가 실행마다 바뀌지 않게 id 로 한 번 더 가른다.
+const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+const newestFirst = (a, b) => (a.publishedAt === b.publishedAt ? byId(a, b) : a.publishedAt < b.publishedAt ? 1 : -1);
+const oldestFirst = (a, b) => (a.publishedAt === b.publishedAt ? byId(a, b) : a.publishedAt < b.publishedAt ? -1 : 1);
+
 export function mergeItems(oldItems, freshItems, nowIso, keepDays) {
   const cutoff = new Date(Date.parse(nowIso) - keepDays * 86400 * 1000).toISOString();
   const byId = new Map(oldItems.map((i) => [i.id, i]));
@@ -212,7 +217,7 @@ export function mergeItems(oldItems, freshItems, nowIso, keepDays) {
   }
   const items = [...byId.values()]
     .filter((i) => i.publishedAt >= cutoff)
-    .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
+    .sort(newestFirst);
   return { items, added };
 }
 
@@ -226,7 +231,7 @@ function bigrams(title) {
 
 // 같은 소식을 여러 매체가 받아쓴 글을 한 묶음으로 본다. 묶음 이름은 가장 먼저 나온 글의 id.
 export function clusterItems(items) {
-  const sorted = [...items].sort((a, b) => (a.publishedAt < b.publishedAt ? -1 : 1));
+  const sorted = [...items].sort(oldestFirst);
   const heads = [];
   const clusterOf = new Map();
   for (const item of sorted) {

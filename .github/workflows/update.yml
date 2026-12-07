@@ -10,6 +10,7 @@ on:
     types: [opened, edited, closed, reopened, deleted]
 
 permissions:
+  actions: read
   contents: write
   issues: write
   pages: write
@@ -27,6 +28,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -46,8 +49,8 @@ jobs:
           git add data/items.json data/reports.json data/state.json 2>/dev/null || git add data/items.json data/reports.json
           if ! git diff --cached --quiet; then
             git commit -m "데이터 갱신"
-            git pull --rebase
-            git push
+            # 그사이 다른 실행이 먼저 저장했다면 이번 저장은 건너뛴다. 다음 수집 때 다시 맞춰진다.
+            if git pull --rebase; then git push; else git rebase --abort; echo "저장 건너뜀"; fi
           fi
       - name: 사이트 묶기
         run: |
