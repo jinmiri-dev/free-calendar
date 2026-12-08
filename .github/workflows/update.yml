@@ -55,7 +55,7 @@ jobs:
       - name: 사이트 묶기
         run: |
           mkdir _site
-          cp -r index.html assets data feeds _site/
+          cp -r index.html assets data feeds sitemap.xml google5c0761e465d54be4.html _site/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -303,3 +303,12 @@ test('공유 미리보기: 카카오톡 등에 붙였을 때 쓸 제목, 설명,
   const png = readFileSync(new URL(`../${image.slice(og('url').length)}`, import.meta.url));
   assert.equal(png.subarray(1, 4).toString(), 'PNG');
 });
+
+test('검색 등록: 구글 소유 확인 파일과 사이트맵이 배포 묶음에 들어간다', () => {
+  const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
+  assert.equal(read('google5c0761e465d54be4.html').trim(), 'google-site-verification: google5c0761e465d54be4.html');
+  assert.match(read('sitemap.xml'), /<loc>https:\/\/jinmiri-dev\.github\.io\/free-calendar\/<\/loc>/);
+  const workflow = read('.github/workflows/update.yml');
+  assert.match(workflow, /cp -r [^\n]*google5c0761e465d54be4\.html/);
+  assert.match(workflow, /cp -r [^\n]*sitemap\.xml/);
+});
