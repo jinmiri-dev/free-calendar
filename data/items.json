@@ -1,6 +1,82 @@
 {
  "items": [
   {
+   "id": "7e64a5d9c583",
+   "title": "요즘 은행 달력 구하기 힘들대",
+   "source": "디시 기타 국내 드라마",
+   "url": "https://gall.dcinside.com/board/view/?id=drama_new3&no=25050671",
+   "publishedAt": "2026-12-08T07:28:00.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "7e64a5d9c583"
+  },
+  {
+   "id": "2fccec7b13c2",
+   "title": "새해엔 ‘돈쭐’ 나자…시작은 은행 달력 [해시태그]",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiQjdPMU5tU2ViSkFNTDU5cmU2YnZNbnV5QjhYZ2xrZXdzS3R6YUxPM2RQc29lM0hLWWNhRkdQX1VTV3Z3eXNKMjhkcEFWMklNZ0tMZA?oc=5",
+   "publishedAt": "2026-12-08T06:53:00.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "2fccec7b13c2"
+  },
+  {
+   "id": "5d499a4b1058",
+   "title": "동두천 새롬공인중개사사무소 조윤실 대표, 달력 나눔부터 청소년 진로교육까지",
+   "source": "유스연합",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Va0hua3BVR3c4Y0JEcEpESTFXelJ0THdmSzhVaVdIRk9SWW43dmVxVU0ydFVKQXN3czVIV3k4RlBBZWw1QlNYZ0d2MnE2SjdqMjVj?oc=5",
+   "publishedAt": "2026-12-08T06:31:47.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "5d499a4b1058"
+  },
+  {
+   "id": "fe49fa01805f",
+   "title": "은행 달력은 오픈런, 병원 달력은 좀…새해 달력에 얽힌 속설",
+   "source": "레이디경향",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3UmVLV056bkg3ZmFUVVV1eVd4MWExckNwNTJaS25rWjFFd1c1Ylc2a2RhSUNCUHpqdUpZX2NhRHY5cEhOZ3pfNmZkQnREZ0dIZnpvTXV6Qmtld1lGcWZZWURQbw?oc=5",
+   "publishedAt": "2026-12-08T05:40:00.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "fe49fa01805f"
+  },
+  {
    "id": "bfdbe8a34939",
    "title": "606만부 찍어도 부족하다…은행 달력 올해도 '품귀 대란'",
    "source": "미래경제",
@@ -18,6 +94,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-08T05:05:19.132Z",
    "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "255baf7e10d4",
+   "title": "새해 달력 소진 안내문 붙은 은행",
+   "source": "데일리한국",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvaG1yUVV6UTZncnpqX1FuNTRseFYyYktfRTFhMW5NYktRUmNRR3ZMX3l5YnUwMnkzeVNkbmFxMVNUNWI3eW1lRzZVc21MU1U1OS1tZ2sxVEZoSzVnNDBnMlZVMHRiR1ltNDdWdVRfTdIBc0FVX3lxTE5IQW1mdGFPSVVRWkppdFNlYTg3STNFU3ctaHY4TEYwbWlCMkxJYjVkYWdQdk55c0dvVkhPY2dUcU9yM2JTUGdjbTk4aUpxbWpWMDVzQlFkanZOdzVLYW82RFhtUmpqWXdfYm16RVMyZWJYS1E?oc=5",
+   "publishedAt": "2026-12-08T03:41:12.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "255baf7e10d4"
   },
   {
    "id": "49fa9d468c58",
@@ -1658,6 +1753,27 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "2cac36a59a81"
+  },
+  {
+   "id": "62853c6a4d93",
+   "title": "용인특례시, 고향사랑기부자 100명 추첨…조아용 달력·머그컵 증정",
+   "source": "www.skedaily.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTjlBMkZsQWFma0hFZ0tmNTQ4Q0VBTkRYTWpwMzdNTkJfbm5oTC1ZSmxvUFZ1MHBXd2NpQ3Z6bXlSbWJELW13OGRIMkcyS1ZDbGZNRXdHLV9ZdkJiSEIxcXhtSlhfYjFJdnc?oc=5",
+   "publishedAt": "2026-11-22T08:00:00.000Z",
+   "date": "2026-11-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-08T08:59:47.101Z",
+   "cluster": "62853c6a4d93"
   },
   {
    "id": "2bd43f6da19c",
