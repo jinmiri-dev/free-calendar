@@ -1,6 +1,101 @@
 {
  "items": [
   {
+   "id": "bc1f583adffc",
+   "title": "“달력 배부 끝났습니다”",
+   "source": "국제신문",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjJQME5zdlJDM19Xbm5qcjNIY3VGX1V5RnNMTENELURSU2RLNVJvdHRKV1RsWWlGd0oyY0t2SFBrTDhKVnNvTXRpRXRHcUlwSjZESVBvbWFTektQTEFMcXMzVDl4UzFpcEdjMTJMUnFtQmhXYkxFYkRKR1JmUm9zdkw5NlBsSHhROHQ1Mk5R?oc=5",
+   "publishedAt": "2026-12-09T10:13:00.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "bc1f583adffc"
+  },
+  {
+   "id": "26ea5c076cc2",
+   "title": "[세상을 보며] 은행 달력- 김정민(경제부장)",
+   "source": "경남신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMjlaUG9VN1hFb1lmam9oZ2xzR0pLX1AxZGVBTGZZTV9OdFp1ZFVwcEhCUVNBTW0xaTc1M3YxTldSYnI4aVF6YVBEdjRHMEwzdFAxRDRfTE9Ydw?oc=5",
+   "publishedAt": "2026-12-09T10:08:59.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "26ea5c076cc2"
+  },
+  {
+   "id": "7b5962242ba9",
+   "title": "공짜 은행 달력이 중고로 5만원…해외서도 주목한 韓달력 쟁탈전",
+   "source": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IWVBITGJFdGVJMkpRZnBQdk9iZlNYbGFwZHA1bHVyYWhTQmNSNG9HMkNTWEM3RkVQQ2dKcU9KZnpWeXBWeHBnbnZRVnVjTG80dWl4OUdn?oc=5",
+   "publishedAt": "2026-12-09T09:28:55.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "7b5962242ba9"
+  },
+  {
+   "id": "460166bbfb00",
+   "title": "돈 들어온다는 韓 공짜 은행 달력, 英 가디언까지 다뤘다",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BLXBSS1NvX1hDRjBSWmRObVRyT0puc2xQX0RsOGlsR3QxMzhsY2d5aDI3Smt2NXdnUFNrMUtBUW1wMmxNa0VhVHNpS3ktVXIzeGk3OE1KYjdYZ0ktRUhtbHBJWHF5QWlnY043cjNOQ1hTM2RVQnFqWNIBeEFVX3lxTE1BLXBSS1NvX1hDRjBSWmRObVRyT0puc2xQX0RsOGlsR3QxMzhsY2d5aDI3Smt2NXdnUFNrMUtBUW1wMmxNa0VhVHNpS3ktVXIzeGk3OE1KYjdYZ0ktRUhtbHBJWHF5QWlnY043cjNOQ1hTM2RVQnFqWA?oc=5",
+   "publishedAt": "2026-12-09T07:58:12.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "460166bbfb00"
+  },
+  {
+   "id": "d68856db5fc7",
+   "title": "\"집에 두면 돈 들어온다\"…재물운 속설에 올해도 은행 달력 대란",
+   "source": "대전일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OazBOWG5ERThRcmlOcHZYUTlkUjktd1ZtdGo5V2dqRi1fLVFJY2RsZG5HdUtBeEhPa1VoZE9PQkxQNzNrMlo1LS03THBrWGI1RDczVWlJUEpEYzN0V2tLcHU0b3RLZ0g5NnhPT2J4MA?oc=5",
+   "publishedAt": "2026-12-09T07:47:00.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "b3802ab2e14e"
+  },
+  {
    "id": "0ee34b4b6a1a",
    "title": "은행 여직원한테 새해 달력 받았는데 루리웹 하시는듯...",
    "source": "디시 블루 아카이브",
@@ -134,6 +229,25 @@
    "cluster": "f328280a6b8c"
   },
   {
+   "id": "5f5f3d461d45",
+   "title": "은행, 새해 달력 소진",
+   "source": "전북중앙",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfRFFMVHhHcEZpMGtwRXd6R21nWi1BWmFjV1BIX1ZzSUZqS0pTZTNhVjR0MzV3S2EwcWJkbnNLaE9SZ3F0SU80YkhsOS1Ud2hTZEZOUktUT280Q0Vqc3lBQ2tlN1lfRDDSAWtBVV95cUxOZXBwVTVMX1A0Mk9WS0JueTR2ek1Ndzd5LWt0WlNQdm1VMkhNM2hJQ002UTVrRXRuRkhkS0NHQ2xUcVQtbm95eXdadXNWaGpSZ2Z3RWZ2SGhUMUlKUDd1dk8wWHJrV0tWMmZUdw?oc=5",
+   "publishedAt": "2026-12-08T09:09:36.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "255baf7e10d4"
+  },
+  {
    "id": "7e64a5d9c583",
    "title": "요즘 은행 달력 구하기 힘들대",
    "source": "디시 기타 국내 드라마",
@@ -170,6 +284,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-08T08:59:47.101Z",
    "cluster": "2fccec7b13c2"
+  },
+  {
+   "id": "c5844c39d49e",
+   "title": "[외신 포커스] 英 가디언도 주목한 한국의 은행 달력 품귀 현상",
+   "source": "월드투데이",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xSWFqa3U0UWVxaTVVZFhJT3FoTEtTNjYxS19BeEpNdmVYYk04ZWZ2SXJoWUFVY2x2c2UzdlNySndJUVh6ZjBvaDluR2RnTEcwanZwWGZidDNDSlVKVEVkUWIySDBGdjJrZ3U2Zm5mNA?oc=5",
+   "publishedAt": "2026-12-08T06:40:22.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
+   "cluster": "c5844c39d49e"
   },
   {
    "id": "5d499a4b1058",
@@ -1294,6 +1427,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "b3a4ab1e8eb7"
+  },
+  {
+   "id": "cf721901e43f",
+   "title": "은행 달력 606만부 풀렸지만 또 품귀…올해도 ‘달력 투어’",
+   "source": "재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Fck42VlFyREhzNGs3a3p0bXRWRTk4U2VLaXNlSlFrTWQ3dnItMXRXYm9Wa1dOTlRHOU9ESjgwNUpIeWJwMUZVSHVXNA?oc=5",
+   "publishedAt": "2026-12-06T22:34:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
    "cluster": "b3a4ab1e8eb7"
   },
   {
@@ -2638,6 +2790,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "07a91ef4c037"
+  },
+  {
+   "id": "8152fb08de47",
+   "title": "편지 한 통에서 시작된 ‘점자달력’ 무료 나눔 27년... 한화그룹, 문체부 장관 표창",
+   "source": "인사이트",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9adkdIU1VFNGVHa2VsNHVyWE5hUV85VkJ3THBOeUZPamJGdmp2TEVPLVRBUTJOQ1pVRXNPMEdWTG93QjRrbVJNeGhaLXlvQQ?oc=5",
+   "publishedAt": "2026-11-04T08:00:00.000Z",
+   "date": "2026-11-04",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T21:09:41.397Z",
    "cluster": "07a91ef4c037"
   },
   {
