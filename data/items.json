@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "0ee34b4b6a1a",
+   "title": "은행 여직원한테 새해 달력 받았는데 루리웹 하시는듯...",
+   "source": "디시 블루 아카이브",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20039673",
+   "publishedAt": "2026-12-09T02:46:00.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "got",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-09T04:50:29.468Z",
+   "cluster": "0ee34b4b6a1a"
+  },
+  {
+   "id": "7b0d4b8640e9",
+   "title": "“은행 달력 받아야 연말이지”...1년짜리 광고판에 606만부 찍는다",
+   "source": "에너지경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeGVaRlNDQkJ1ZTFFaVNvR2tUQUxRMTlWYnlPeWsxd1BtV2Z2R0NqTjlHcUNsU3QzSi1mVkZvZS1aek1fQXNPUlR1VVRmOGh4M0NnWmUtbnpZdi1pWThlX1k1aw?oc=5",
+   "publishedAt": "2026-12-09T02:02:12.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T04:50:29.468Z",
+   "cluster": "7b0d4b8640e9"
+  },
+  {
    "id": "2ab2682d5447",
    "title": "“재물운 들어온다” 은행 달력 품귀⋯중고거래까지 등장",
    "source": "강원일보",
@@ -172,6 +210,25 @@
    "cluster": "fe49fa01805f"
   },
   {
+   "id": "ccacd4ea8409",
+   "title": "\"정말 진짜 없어요\"…연말 은행 달력 대란",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqZFphQ0V1SFlfYXAzbFZJSXFmdHprNUtraEowaEktTUVET0ZLdW95d1QyeHNZSU9adWkwdld5elExR2JGYnRuSk4zVQ?oc=5",
+   "publishedAt": "2026-12-08T04:48:11.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T04:50:29.468Z",
+   "cluster": "ccacd4ea8409"
+  },
+  {
    "id": "bfdbe8a34939",
    "title": "606만부 찍어도 부족하다…은행 달력 올해도 '품귀 대란'",
    "source": "미래경제",
@@ -208,6 +265,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-08T08:59:47.101Z",
    "cluster": "255baf7e10d4"
+  },
+  {
+   "id": "989cfbee1955",
+   "title": "새해 은행 달력 인기 '달력 없습니다!'",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVdi13UDNtaG5oWWZVblI5eGRLMGFLZ194NC1XR25RNF9ZcTBtTDduUkExRnhGSmUxQV9qcmp5WWU5cEpQU25NZmZaQThib2pfSTVndWJCYmN6cXoxRDJOZ9IBYEFVX3lxTFBVdi13UDNtaG5oWWZVblI5eGRLMGFLZ194NC1XR25RNF9ZcTBtTDduUkExRnhGSmUxQV9qcmp5WWU5cEpQU25NZmZaQThib2pfSTVndWJCYmN6cXoxRDJOZw?oc=5",
+   "publishedAt": "2026-12-08T02:47:29.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-09T04:50:29.468Z",
+   "cluster": "6f3baa494843"
   },
   {
    "id": "49fa9d468c58",
