@@ -1,6 +1,141 @@
 {
  "items": [
   {
+   "id": "8321b0c957d5",
+   "title": "“줄 서 보긴 처음이야”…은행 새해 달력 품에 안고 환히 웃는 시민들",
+   "source": "중부일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OVHBmODhjNUNvUUFYbWQ4Zm84U2dBcjhPeXhDUEszUGVyTjFQZ2duMk92RHFxdW9PTEhtWGFOOU9mZFZUOVZsaTFkNHFVVy1sbDY2VXRaQ1lXdEIwRnQtbWswVllqS0p5WWU5bUVVaw?oc=5",
+   "publishedAt": "2026-12-10T09:03:49.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "8321b0c957d5"
+  },
+  {
+   "id": "54c9d9350dd8",
+   "title": "제주민속자연사박물관, 2027년 새해맞이 탁상 달력 무료 배부",
+   "source": "DWBNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTEVhcm54YjI4a1VmcHZrdDd4T3VGeE9WWkk2cnRFOU56VGRvVklPQ2h2eTFvSEFpUjNaQjJTa3dZUlRDQVdldWIzS29NRDUzTHV5UWlUNEVpa0NfOGo3NXFjT0Rtb0lx?oc=5",
+   "publishedAt": "2026-12-10T08:21:11.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "제주"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "54c9d9350dd8"
+  },
+  {
+   "id": "83079cd903a7",
+   "title": "은행 새해달력 얻기 `하늘의 별따기`…재물운 속설에 수요 몰려",
+   "source": "한양경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52amlOa2d4b21zc1N0X0hZYUoxVmhxYlBmSTZXeE5PSkVqU2VXUmZ3SzFLLWV5bXlieXV3NWt1WGRScV9teVlyYXdiY2JGcE9iTUZZQUJiMjhuVndaTzRJcVdMOTRYWV9RV0lFSkY1NS1TUQ?oc=5",
+   "publishedAt": "2026-12-10T08:15:17.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "bd8ebcf3a4fa"
+  },
+  {
+   "id": "dc9cb6141d40",
+   "title": "제일은행 달력 받아옴",
+   "source": "디시 체크카드",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=checkcard&no=28268",
+   "publishedAt": "2026-12-10T07:44:00.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "got",
+   "institutions": [
+    "sc"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "dc9cb6141d40"
+  },
+  {
+   "id": "8bb1c6a77f7b",
+   "title": "\"재물운 부른다더니\"... 한국 은행 달력 품귀 현상에 해외 언론도 주목",
+   "source": "인사이트",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrbU1jWVVyMElPaDVld0plVDdhQmhNTzlieHRVblVzeU45eXBTM3Z3TDhRNnZSbkZLYWlrWHVWUGRMSnUtNDQwY044Zllfdw?oc=5",
+   "publishedAt": "2026-12-10T06:50:09.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "c5844c39d49e"
+  },
+  {
+   "id": "4c53b5c6474b",
+   "title": "은행 달력 받았당",
+   "source": "디시 리센느",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1131377",
+   "publishedAt": "2026-12-10T01:19:00.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "got",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "0ee34b4b6a1a"
+  },
+  {
+   "id": "201803edf99c",
+   "title": "\"돈 들어온대!\" 은행달력 중고거래 근황",
+   "source": "경남신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mX29RUUJyOGRIaFNCUm1WRzZSSlU3ckNycFNRd3hXRi0xT1Z1THRwb2JBLW5rUF9QVV9WU2pCcXBpVnlMRGhNd3VWb1JpQTBXbUYyVzUxVWdnZw?oc=5",
+   "publishedAt": "2026-12-10T01:10:03.000Z",
+   "date": "2026-12-10",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "b3802ab2e14e"
+  },
+  {
    "id": "bc1f583adffc",
    "title": "“달력 배부 끝났습니다”",
    "source": "국제신문",
@@ -341,6 +476,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-08T08:59:47.101Z",
    "cluster": "fe49fa01805f"
+  },
+  {
+   "id": "fd45ba077729",
+   "title": "“제발 화내지 마세요”…‘은행 달력’ 쟁탈전에 은행원 진땀 [잇슈#태그]",
+   "source": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rYlJQc0NnUURVcmJ5VEtRZmxZMXpGc3ppWTFHYm1tTFhoTU1VOW9GczcxY04zUFRHVjgxMDF0SkZLYi1oR290SDN2cFVfMkhUaHJYZFZZbXYwSjA?oc=5",
+   "publishedAt": "2026-12-08T05:04:00.000Z",
+   "date": "2026-12-08",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "bd8ebcf3a4fa"
   },
   {
    "id": "ccacd4ea8409",
@@ -2232,6 +2386,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "ae32308d483d"
+  },
+  {
+   "id": "b3694cc0e554",
+   "title": "케이뱅크, 사장님 고객에 2027 달력 증정…유급휴가비 최대 300만원",
+   "source": "중앙이코노미뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00bDhJYnFDSlBJWVJMb01IaXpsYTBOZXpDNUl3VjZGR25GTE9qLURpLWVBQjBUdkcwM0NFNTdMSFJQbzVwaVZlSjVVTzdSQWRZTlQ0X3NkeWRoYmwyeDVuSW1UanFBQ284MTV5TXlOemZPdw?oc=5",
+   "publishedAt": "2026-11-17T08:00:00.000Z",
+   "date": "2026-11-17",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-10T10:28:03.252Z",
+   "cluster": "b3694cc0e554"
   },
   {
    "id": "0366f5706744",
