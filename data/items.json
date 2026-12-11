@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "e2b9fa0678f0",
+   "title": "안성시, ‘2027년 청렴달력’ 자체 제작·배포",
+   "source": "경인미래신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45VjRzdXc3M08zZWNIZFZGeGREZ2NrZWZhdnMzQVBkY1J0dE1tZzI4Q0JzdVQ0azE4T2l1VVlqSjBnSEQ4OEpWSGkydVpmN19Qc3VOLVQxSGdsdWpZZmR2aUN3?oc=5",
+   "publishedAt": "2026-12-11T02:41:41.000Z",
+   "date": "2026-12-11",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T05:55:55.174Z",
+   "cluster": "e2b9fa0678f0"
+  },
+  {
+   "id": "f992a5ad8e0e",
+   "title": "바른몸한의원 구교준 원장, 아조타아조아 2027년 달력 나눔 동참",
+   "source": "패트론타임스",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JSmdlcENDVmFIUUJWTmRNeWV3WXRldGdPeWk5ZTlsRHhKUTFIUThtZFpIcHFnQkwxZUttQnUyZVdWNHdnYnRTNzZvTWpNMFpmSW5N?oc=5",
+   "publishedAt": "2026-12-11T02:25:21.000Z",
+   "date": "2026-12-11",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T05:55:55.174Z",
+   "cluster": "f992a5ad8e0e"
+  },
+  {
    "id": "8321b0c957d5",
    "title": "“줄 서 보긴 처음이야”…은행 새해 달력 품에 안고 환히 웃는 시민들",
    "source": "중부일보",
@@ -2173,6 +2211,25 @@
    "cluster": "c65e54e6d40c"
   },
   {
+   "id": "6af227693673",
+   "title": "영주 농특산물이 디저트로…2027년 레시피 달력 무료 배부",
+   "source": "경북일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWGNEbV9kbjRLNnFuZ1Frd1R5SmQtTnFfUjFIcmdrRDBULUNvemM5NERvR3NnN3pMQXFGS3l1WG5jQXJCVTloSGk0cGw3bVVNTU5jNmhOeTh5VnFWYlJzUUN6Wl81R0xhb2paYm1uWQ?oc=5",
+   "publishedAt": "2026-11-29T06:54:43.000Z",
+   "date": "2026-11-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T05:55:55.174Z",
+   "cluster": "6af227693673"
+  },
+  {
    "id": "d6ebc295b808",
    "title": "영주시, 지역 농특산물로 만든 '디저트 달력' 30일부터 무료 배부",
    "source": "뉴스1",
@@ -2209,6 +2266,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "3dcaec8ad88e"
+  },
+  {
+   "id": "4c3134d08fdc",
+   "title": "지방세 홍보용 2027년 탁상 달력 제작 배부",
+   "source": "삼다일보",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1obk1rNmxSRzhZMng0YXZ3bkVteVZQel9iX1djT1BqSjluXy0ySDJTLUxIU2piRFlNS0VrdnR4UXc4MDRnckczbnFSYVhycXJkVEZUalYxa2k3dTNVUEp1bWt0OE9XeFNiS01pQg?oc=5",
+   "publishedAt": "2026-11-25T05:10:00.000Z",
+   "date": "2026-11-25",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T05:55:55.174Z",
+   "cluster": "b2f11871f1f6"
   },
   {
    "id": "b2f11871f1f6",
@@ -2811,6 +2887,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "737ea5720c3e"
+  },
+  {
+   "id": "f4030872fef0",
+   "title": "니콘이미징코리아, 유저들의 사진으로 새해 연다…한정판 캘린더 1500명 증정",
+   "source": "스포츠서울",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55WGI0VW5uS29FN1ZFbmo1NXZFcjlWalM4U3l4SkdjSWtjU1ZJcWpQUjlVMlN0ckYtUUkwazRNX29VQlFjd1FsdElTYkVNX2JROVFTczlIX1E?oc=5",
+   "publishedAt": "2026-11-09T08:00:00.000Z",
+   "date": "2026-11-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T05:55:55.174Z",
    "cluster": "737ea5720c3e"
   },
   {
