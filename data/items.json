@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "3d86b86d7e0a",
+   "title": "코나 달력 나눔받은 후기",
+   "source": "디시 러브라이브! 니지동",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=nijidon&no=854395",
+   "publishedAt": "2026-12-11T13:57:00.000Z",
+   "date": "2026-12-11",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-11T23:37:54.826Z",
+   "cluster": "3d86b86d7e0a"
+  },
+  {
+   "id": "fbc9a9f30753",
+   "title": "[위클리비즈] 걸어두면 돈 들어온다고?…606만 부 찍어도 은행 달력 품귀",
+   "source": "서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56VnpHRHAzRGVkWldIOEpkQTZXUmo4X1BORFdINFNVWV85TzZzQ3dTVzFydm1MUHlkQVl6MWNJVUJyWDNLNjhmbmVIY1huT2Nucjk4RnYyMTQ2MG9rYlVtSHY1TXo?oc=5",
+   "publishedAt": "2026-12-11T09:45:55.000Z",
+   "date": "2026-12-11",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-11T23:37:54.826Z",
+   "cluster": "fbc9a9f30753"
+  },
+  {
    "id": "e2b9fa0678f0",
    "title": "안성시, ‘2027년 청렴달력’ 자체 제작·배포",
    "source": "경인미래신문",
