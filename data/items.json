@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "47d1643eb6a9",
+   "title": "'제발 화내지 마세요' 올해도 은행 달력 대란... 인기 이유는?",
+   "source": "금강일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xM2pQZEtqR1VPd2F3SWF2bEZYU2Y4bzQtcDlwRF9ybG42bDRWZngtMjVMTzRWdHg3M2ZNWmM2TW5vVnF5RWRrbm1lLVIwa21WZVcwTHlEV2ZhZFFrN0syaUpZS2MzcWx4?oc=5",
+   "publishedAt": "2026-12-12T12:25:00.000Z",
+   "date": "2026-12-12",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-12T14:51:51.647Z",
+   "cluster": "47d1643eb6a9"
+  },
+  {
+   "id": "f277c32825e5",
+   "title": "'은행 달력 걸면 돈 들어와요' 은행별 달력 이벤트 정리",
+   "source": "금강일보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NQ1VPU3dKcFRzSHk3aFlxV1lBV1BmWlBPUFlYdFgxcDFmRWY3a19FM0JTZUtaSXl3emFBZnZGSnR3NG8xc045aURTejYwWWRPWC1xZTlXMXRTMzNzZEJCWkE1ZTdJaVQz?oc=5",
+   "publishedAt": "2026-12-12T08:00:00.000Z",
+   "date": "2026-12-12",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-12T14:51:51.647Z",
+   "cluster": "fbc9a9f30753"
+  },
+  {
    "id": "3d86b86d7e0a",
    "title": "코나 달력 나눔받은 후기",
    "source": "디시 러브라이브! 니지동",
@@ -2227,7 +2265,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "3dcaec8ad88e"
+   "cluster": "5bf0b48f9f15"
   },
   {
    "id": "c65e54e6d40c",
@@ -2246,7 +2284,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "c65e54e6d40c"
+   "cluster": "1bf715ed993c"
   },
   {
    "id": "6af227693673",
@@ -2265,7 +2303,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-11T05:55:55.174Z",
-   "cluster": "6af227693673"
+   "cluster": "1bf715ed993c"
   },
   {
    "id": "d6ebc295b808",
@@ -2284,7 +2322,45 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "3dcaec8ad88e"
+   "cluster": "d6ebc295b808"
+  },
+  {
+   "id": "fbd83fdb1bcb",
+   "title": "화순 청년들락서 크리스마스 콘트리·2027년 달력 만든다…참가비 무료",
+   "source": "전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ObWRKSkk2OGIwOExvUFlIZ2ZnZTdJUDVCSUJIeFV1eFppVUd6amlJM2VLSjYzSGwzdElhaEVZcVJtcTRoMHNtN0VFVE9Bc2VPM3ExYUtoVncwOTFTakd6NmhTdFdoY2dmdE5CWnZCYw?oc=5",
+   "publishedAt": "2026-11-28T15:20:00.000Z",
+   "date": "2026-11-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-12T14:51:51.647Z",
+   "cluster": "fbd83fdb1bcb"
+  },
+  {
+   "id": "1bf715ed993c",
+   "title": "영주 농·특산물 담은 '디저트 달력' 무료 배부",
+   "source": "BBS",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00M0VKd1NELV9vUUc2NkhnRW1USEU1RVB6TEtndGZHdGMtX0tpYXRjazNjUVVvaWpZamJib3VUV3ZsSEdqWXBNZ1Jna3JUZUo1dkxfY2RweEp1d1NGMGlPSERiQldoVWVVN0l3?oc=5",
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "date": "2026-11-27",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-12T14:51:51.647Z",
+   "cluster": "1bf715ed993c"
   },
   {
    "id": "3dcaec8ad88e",
@@ -2303,7 +2379,26 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "3dcaec8ad88e"
+   "cluster": "5bf0b48f9f15"
+  },
+  {
+   "id": "5bf0b48f9f15",
+   "title": "영주시, 달콤한 매력을 한 권에… ‘디저트 달력’ 무료 배부",
+   "source": "안동데일리",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFMDVBYVVJYUhNYkR4ME15bWhYelIwY2lHeC1abTFCcDBWS1pLLUJLY09zTU9xWjN6X3N0UTRtNVM3UktvX0tMdEdEQzYtSXRFYm1mUjBuR21Od3MtVWNuSjBnR05ON1QzU245LVhwMA?oc=5",
+   "publishedAt": "2026-11-27T02:18:44.000Z",
+   "date": "2026-11-27",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-12T14:51:51.647Z",
+   "cluster": "5bf0b48f9f15"
   },
   {
    "id": "4c3134d08fdc",
