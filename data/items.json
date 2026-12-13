@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "74ba401e7609",
+   "title": "보은군 회남면이장협의회, 지역 명소 담은 2027년 달력 배부",
+   "source": "메가충청뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwTjRKaWh2YjliSENFRGF4UFp6SkY5bWNHTUtOVVRjUVhfNlFhb1BkdXh6VlNvY2piYWNxRko0YXN0dE80UzJnQ0RuZGhVM1JPU2hNdVRIaDhJQVkzYkhiZmJoNW9kdDJXSU4yZg?oc=5",
+   "publishedAt": "2026-12-13T23:11:41.000Z",
+   "date": "2026-12-14",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-13T23:51:23.680Z",
+   "cluster": "74ba401e7609"
+  },
+  {
+   "id": "a08e1d7b3364",
+   "title": "오픈런 부르는 은행 달력…KB국민-민음사 협업, 하나-하정우 그림, 우리-아이유 앞세워",
+   "source": "소비자가 만드는 신문",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSUWljLTJMRXBVUWJVcmxfVUhwNU9VbmVNcWY0UV9mVjA4cmh4elZ1ZFpMUUU4MzQyM0lIbEJZY2hPV0Z5a3ZDMkpGdFFwQXl3UXVmZjZEak05Z1dwSllORm1XRHBHamQ5UEt6NTk2aHRWZEU?oc=5",
+   "publishedAt": "2026-12-13T21:10:00.000Z",
+   "date": "2026-12-14",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "kb"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-13T23:51:23.680Z",
+   "cluster": "a08e1d7b3364"
+  },
+  {
    "id": "2bc44e6814f8",
    "title": "5대 은행 달력 열전... 2027년 내 책상 위 주인공은",
    "source": "신아일보",
@@ -2869,6 +2907,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "80e1ed93aec2"
+  },
+  {
+   "id": "8d3bee11855e",
+   "title": "올해도 돌아왔다! 화상환자 돕는 '소방관 희망나눔 달력'…3,000부 한정",
+   "source": "서울특별시",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrZjFtQ1MyRHFtaXo1TUMwQzc4N2VBMGc2VjBqdFQyUHhKbU1fdE5fZERyXzVqVk1SMno3NGxleUs0MzlWcUZoWExicDBTa3lXcUg1alpodWU?oc=5",
+   "publishedAt": "2026-11-12T08:00:00.000Z",
+   "date": "2026-11-12",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-13T23:51:23.680Z",
+   "cluster": "8d3bee11855e"
   },
   {
    "id": "d67aed7765ea",
