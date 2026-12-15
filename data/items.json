@@ -20,6 +20,25 @@
    "cluster": "c1c2a7b70e18"
   },
   {
+   "id": "5d0238380f01",
+   "title": "아산경찰서, 피싱범죄 예방 위한 책상달력과 수건 배부",
+   "source": "뉴스팟",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SNjA4Tzg2MTdZUncxQjd6ems1cXR1S2R2ZHZCNWFLZ3llSzB5RWs3OUhZR08telUzTGZkTnNMU0FxNEk?oc=5",
+   "publishedAt": "2026-12-14T08:31:20.000Z",
+   "date": "2026-12-14",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-15T11:33:10.261Z",
+   "cluster": "6382520a1803"
+  },
+  {
    "id": "6382520a1803",
    "title": "아산경찰서, 노인대학 찾아 피싱예방 교육…달력·수건 200명에 배부",
    "source": "아산데일리",
@@ -3156,6 +3175,25 @@
    "cluster": "acdd7aa29657"
   },
   {
+   "id": "47ada78bf8ca",
+   "title": "니콘이미징코리아, '2027 한정판 캘린더' 증정 이벤트…1500명 추첨",
+   "source": "뉴스플릭스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56Y3pRVldjX3hxQ2NJQmRPczJxSkh6a25PNUlqVDZzaXpZMy1BUUluZ0t3WTdSczg1ZGwxRTNFN3NteHZ3MlRKSDZmSVlKM1p0ZW1fOGF4SG5YVF9SQU9hejl6dEV4dnRrbURhXw?oc=5",
+   "publishedAt": "2026-11-09T08:00:00.000Z",
+   "date": "2026-11-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-15T11:33:10.261Z",
+   "cluster": "47ada78bf8ca"
+  },
+  {
    "id": "737ea5720c3e",
    "title": "니콘 유저들의 사진이 달력으로… 2027 한정판 캘린더 1,500명에게 무료 증정",
    "source": "뉴스탭",
@@ -3172,7 +3210,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "737ea5720c3e"
+   "cluster": "47ada78bf8ca"
   },
   {
    "id": "f4030872fef0",
@@ -3191,7 +3229,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-11T05:55:55.174Z",
-   "cluster": "737ea5720c3e"
+   "cluster": "47ada78bf8ca"
   },
   {
    "id": "18521137f777",
@@ -3742,6 +3780,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:35:36.161Z",
+   "cluster": "81c9b8ee49a7"
+  },
+  {
+   "id": "e296f99d783e",
+   "title": "우리금융, 무형유산 알리는 2027년 탁상형 달력 제작·배포",
+   "source": "이코노뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RQWF5ZE56bk5sN0V4M0twcXlQek5MT0tJVHlDS1hsaVFKVmF6R2duS2pNd1pmVXl3bl91RXZpWkhFX2Nnb1hCVkxVUi1lbW1rNVJLSk94TWdZTzNVaXJOalFWa0RMMm1QUTBNQXBSYw?oc=5",
+   "publishedAt": "2026-11-03T08:00:00.000Z",
+   "date": "2026-11-03",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "woori"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-15T11:33:10.261Z",
    "cluster": "81c9b8ee49a7"
   },
   {
