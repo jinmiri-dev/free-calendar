@@ -1,6 +1,103 @@
 {
  "items": [
   {
+   "id": "6f9c9f6424ac",
+   "title": "용인시, 19~20일 '조아용 산타데이'…관광앱 가입 인증하면 달력 증정",
+   "source": "동방일보",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDTGhPTzdiMzI3VjV5RWV5dmYyeGU0N25jQ0w1dUo1aHpobXdXckF1UUtuZ0tnUURuaUt3bDd0OXdtSjRnTW5IeU5BNjV2ZjcxalZVd0ZwQkRwcW5aWkk1eEk1OFRQdk5JTWtiVFlaQnFmSkE?oc=5",
+   "publishedAt": "2026-12-16T02:05:55.000Z",
+   "date": "2026-12-16",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "6f9c9f6424ac"
+  },
+  {
+   "id": "265f18b85077",
+   "title": "영월군, 2027년 농가 경영기록달력 4,500부 제작·배부",
+   "source": "웹이코노미",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BWU52Z1RzdjJENTRDTHJOZmxfZVIxLWdvdlEtOHBzOElNSHhkaVlfbks5VzMxeWE5aUZjSnh5VVRuV1p2emM4elkwZEoyeVVUR2FLLVBPTVgzWEI5ZTJiZUhPamZrbHEyWXFOUVpteFlaQQ?oc=5",
+   "publishedAt": "2026-12-16T01:51:43.000Z",
+   "date": "2026-12-16",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "0b9b426d2f2d"
+  },
+  {
+   "id": "77ed9d5ac1b7",
+   "title": "열흘 단위로 농사 일정 짚는다···영월 달력 배부",
+   "source": "CNB뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFVjZiYmg0UkVoQ29PTXZ6QTFXNWZveWZnamlzQ0FQZFdsYlVKT2Nxcm5ZU1ZJMjVnUUNIQTViRkl0Zk9KRWlZWTRRcGQ4dlc4T3NZb3p6N285MV81N194eUJtbS1iV3RPc04w?oc=5",
+   "publishedAt": "2026-12-16T01:05:54.000Z",
+   "date": "2026-12-16",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "77ed9d5ac1b7"
+  },
+  {
+   "id": "0b9b426d2f2d",
+   "title": "영월군, 2027년 농가 경영기록달력 배부",
+   "source": "뉴스파이어",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHalgyN2JrYWlxanI3d2NRSno4NlNMNnJfZHUyOGF6WjVFeDdYY2poaU56b1hkV3RxU2NFRW9MOUV6OUJaMXFQbHY4d2dkaTI4QWVLQUN3cDJGM0FtRU1ESXg2ZHdDeWdzbUJlZjBUWQ?oc=5",
+   "publishedAt": "2026-12-15T23:17:49.000Z",
+   "date": "2026-12-16",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "0b9b426d2f2d"
+  },
+  {
+   "id": "77a1f827e933",
+   "title": "새해 재물복 기원하는 한인은행 달력…2027년판 배포",
+   "source": "미주중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qVndRcTFYVGdpTnZMcFB3RTdqZGNxR2V5ZC1KVVp5c1FZNU9PbVJ0X1A4U2MxeExVd0EyTHE2MHE4X0IweWVBTExWODd1WmV1Tk5YUTU5SGI0RlM2OHlWVGN3?oc=5",
+   "publishedAt": "2026-12-15T02:45:00.000Z",
+   "date": "2026-12-15",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "77a1f827e933"
+  },
+  {
    "id": "c1c2a7b70e18",
    "title": "'귀한 은행 달력' 공짜로 받아서 돈벌이",
    "source": "인천일보",
@@ -459,6 +556,25 @@
    "cluster": "7b5962242ba9"
   },
   {
+   "id": "9475b66c5f13",
+   "title": "공짜 은행 달력이 중고로 5만원…해외서도 주목한 한국 달력 쟁탈전",
+   "source": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IWVBITGJFdGVJMkpRZnBQdk9iZlNYbGFwZHA1bHVyYWhTQmNSNG9HMkNTWEM3RkVQQ2dKcU9KZnpWeXBWeHBnbnZRVnVjTG80dWl4OUdn?oc=5",
+   "publishedAt": "2026-12-09T09:28:55.000Z",
+   "date": "2026-12-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "7b5962242ba9"
+  },
+  {
    "id": "460166bbfb00",
    "title": "돈 들어온다는 韓 공짜 은행 달력, 英 가디언까지 다뤘다",
    "source": "뉴시스",
@@ -779,7 +895,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-09T04:50:29.468Z",
-   "cluster": "ccacd4ea8409"
+   "cluster": "6a5faa28d25b"
   },
   {
    "id": "bfdbe8a34939",
@@ -1181,6 +1297,44 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T12:41:52.940Z",
    "cluster": "bd8ebcf3a4fa"
+  },
+  {
+   "id": "49de290b6182",
+   "title": "\"없습니다, 진짜 없습니다\"…은행달력 인기가 어느 정도길래",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zaS01M3BHWkx4TXl3aHI3QnB0akxXQ2JvS01CQXV0alc5bVZpVVdhMkU1UHRoTTR6aEVLN1dPLU42eU5OM3k5OHFhbw?oc=5",
+   "publishedAt": "2026-12-07T08:00:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "49de290b6182"
+  },
+  {
+   "id": "6a5faa28d25b",
+   "title": "\"없어요, 정말 없어요\"…은행 달력 대란에 등장한 읍소문",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBUjJ4QjlnSlV0RFJJdzIyOGNuenl6WFYxY2E2UnF2MjlVTmtKUGM4M0p3RmlGa25nTEJJTFZNX3lRVGhDY2tPTjJmTQ?oc=5",
+   "publishedAt": "2026-12-07T08:00:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-16T05:58:37.141Z",
+   "cluster": "6a5faa28d25b"
   },
   {
    "id": "1de6023a527b",
