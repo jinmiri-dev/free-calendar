@@ -6,7 +6,7 @@
 
 ## 움직이는 방식
 
-GitHub Actions 가 두 시간마다 `scripts/update.mjs` 를 돌립니다.
+GitHub Actions 가 두 시간마다 `scripts/update.mjs` 를 돌리도록 예약해 두었습니다. GitHub 예약 실행은 밀리거나 건너뛰는 일이 잦아서 실제 수집은 하루 한두 번인 날도 있습니다.
 
 1. 구글 뉴스 검색(RSS)과 디시인사이드 통합검색에서 달력 글의 제목과 링크를 모읍니다.
 2. 제목의 낱말로 기관, 지역, 종류(배부 소식, 품귀·소진, 받았다는 글)를 붙여 `data/items.json` 에 쌓습니다.

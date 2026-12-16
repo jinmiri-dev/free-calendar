@@ -242,6 +242,8 @@ test('toItem: 커뮤니티 글은 받았다·못 받았다는 글만 남기고 �
   assert.equal(mk('우리은행 달력 겟또').kind, 'got');
   assert.equal(mk('은행달력 왜 안주니').kind, 'soldout');
   assert.equal(mk('부산은행 서면지점 달력 받았어요', 'naver-blog').kind, 'got');
+  // "나눔받은 후기"는 나눠 준다는 소식이 아니라 받았다는 글이다.
+  assert.equal(classifyKind('코나 달력 나눔받은 후기', true), 'got');
   assert.deepEqual(mk('부산은행 서면지점 달력 받았어요', 'naver-blog').districts, ['부산진구']);
   assert.equal(mk('은행 달력이 왜 필요한가요'), null);
   assert.equal(mk('은행 달력 받았는데 존나 큼'), null);
