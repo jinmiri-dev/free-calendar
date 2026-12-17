@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "cbea8c66d82b",
+   "title": "평택시, 지방세 홍보용 2027년 탁상 달력 배부",
+   "source": "경인경제",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wUHVMVVZVR05vM2otU1VPcmdZZEQyYjNWem56bmRSTW5BbDJrZGQ4bE5tQy1keEd2eVUteUg0cnlFM0dOSzJSTG5jTE1XbWRzMHlTdWJzZlhlNEZ1bUZHeVJlTm5hN0RR?oc=5",
+   "publishedAt": "2026-12-17T05:52:43.000Z",
+   "date": "2026-12-17",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T05:57:24.948Z",
+   "cluster": "cbea8c66d82b"
+  },
+  {
    "id": "fb236ebc5481",
    "title": "여전히 귀한 은행 달력⋯ 달라진 연말 달력 풍경",
    "source": "충북일보",
@@ -4089,6 +4110,28 @@
    "cluster": "81c9b8ee49a7"
   },
   {
+   "id": "dbc8c043346c",
+   "title": "한화그룹, 2027년 점자달력 4만 부 무료 배포…11월 13일까지 신청",
+   "source": "웹이코노미",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qUnlOalU5ak0tcHNRRU0tLTJsU3dTR0gzUnZaejIzb0FVMGlsTUlXRzQwTTZqbWJCVGllY2VjNHc5cU9TSVAwY0RZSF9SeEtFSlBoZTBmMlM4UkdkZVRIWjFOSHcwV0dkN2tmR082WGxNdw?oc=5",
+   "publishedAt": "2026-10-20T07:00:00.000Z",
+   "date": "2026-10-20",
+   "eventDate": "2026-11-13",
+   "period": {
+    "start": null,
+    "end": "2026-11-13"
+   },
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T05:57:24.948Z",
+   "cluster": "156dc3888c85"
+  },
+  {
    "id": "08fd9ac0b279",
    "title": "‘훈맹정음’ 반포 100주년…한화, 점자달력 4만 부 나눔",
    "source": "매일일보",
@@ -4257,6 +4300,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "08fd9ac0b279"
+  },
+  {
+   "id": "ea6c0b84f002",
+   "title": "한화그룹, 2027년 점자달력 4만부 무료 배포…27년째 나눔",
+   "source": "팍스경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNWVFMnQ0aVIyODJFVHVBQkEzS1NNbUw3RXhwSVlXdDJPMkstV1hpX3gzZ1pfSjBsZEhZTlRlNHVVNFVkUUx6MW1TOVNQSERZWlJBeXRpWHVQYVhxd3A2OEJFblEtdXNy?oc=5",
+   "publishedAt": "2026-10-19T07:00:00.000Z",
+   "date": "2026-10-19",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T05:57:24.948Z",
    "cluster": "08fd9ac0b279"
   },
   {
