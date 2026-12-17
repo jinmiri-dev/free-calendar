@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "0048f31867ba",
+   "title": "평택시, 지방세 정보 담은 2027년 탁상 달력 4,000부 배부",
+   "source": "국제뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUjRSZGNoMEljTkE3NmJvODZHUWVoVUxvYUpVV25OM2xNd0J6Y2xXNnVfWmJKcndRRzFKWUFKU2hpLUdMRW40NnMtQ1RxemlmLXhYbTU1X2VhSmJEX3dUNTJrUjRSVDQ0QTlTNGZn?oc=5",
+   "publishedAt": "2026-12-17T14:13:12.000Z",
+   "date": "2026-12-17",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T19:03:17.773Z",
+   "cluster": "cbea8c66d82b"
+  },
+  {
+   "id": "25a1c7d3990f",
+   "title": "평택시, 2027년 지방세 안내 달력 4,000부 배부",
+   "source": "웹이코노미",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rdFM1Ml9OMWgtVktHRk0tUy1Jb1lFMjFuWHhKek1RNkdhel9kQ1ZTYVlIaVZsc004LU5mZHpJVEVuS2VYbFNDZ0s3VTBzcGt2QllBa2JkSUdaVEYwbEVydUFKcmZEeFV3TUNwQzNDaFVKZw?oc=5",
+   "publishedAt": "2026-12-17T13:28:27.000Z",
+   "date": "2026-12-17",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "경기"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T19:03:17.773Z",
+   "cluster": "cbea8c66d82b"
+  },
+  {
    "id": "c086c95c2d7f",
    "title": "회남면이장협의회, 회남 명소 담은 2027년 달력 배부",
    "source": "보은신문",
@@ -3708,6 +3750,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "e543589fc130"
+  },
+  {
+   "id": "e5d491c6ad09",
+   "title": "한화그룹, 점자달력 제작·무료배포 문화체육관광부장관 표창 수상...‘한화클래식 2026’ 음악 공연 진행",
+   "source": "여성소비자신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcExMVVpGTmRuT2U2cHVKUlY3RWRpc1FFZ0dJNU1QVFVPQzVDYjR6OU94U3JlRU1DaVVXeHBoTUdvLU9wSjloOGNXTUVJZHVsekI1QWJHY01fS21GR0NkVjNrcFhQNFU?oc=5",
+   "publishedAt": "2026-11-04T08:00:00.000Z",
+   "date": "2026-11-04",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T19:03:17.773Z",
    "cluster": "e543589fc130"
   },
   {
