@@ -1356,6 +1356,25 @@
    "cluster": "6a5faa28d25b"
   },
   {
+   "id": "d91446e2d536",
+   "title": "\"제발요\"…은행 달력 품귀에 읍소까지",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UdllTa2NxQzlwbmV1aTB4dlVkd21PZ2pBQ3BIaGNpdjIzdzJtNzFLdjBpZFc0YWdDOHExOGlyZ0RiSWN3bTJ3RzAtNA?oc=5",
+   "publishedAt": "2026-12-07T08:00:00.000Z",
+   "date": "2026-12-07",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T00:09:57.395Z",
+   "cluster": "d91446e2d536"
+  },
+  {
    "id": "1de6023a527b",
    "title": "\"달력 없어요, 제발 화내지 마세요\"…은행 달력 600만부 찍어도 품귀",
    "source": "파이낸셜뉴스",
@@ -3440,6 +3459,25 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
+   "cluster": "07a91ef4c037"
+  },
+  {
+   "id": "76a46f4fd4f5",
+   "title": "한화, 27년 점자달력 나눔에 문체부 장관 표창…장애인 지원 다각화 지속",
+   "source": "녹색경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OXpvLTVWNjFXQm5mT25mQUtNUzhHTE5qSHNGMTd4QklCdGd4RW1OV3BhU2cwNmNzNTc2RmVFYW40b1kyd1FESTZZQnNWd1hnZkJjdUlyNThmV1pETmstcjh2eFhsSjMz?oc=5",
+   "publishedAt": "2026-11-05T08:00:00.000Z",
+   "date": "2026-11-05",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-17T00:09:57.395Z",
    "cluster": "07a91ef4c037"
   },
   {
