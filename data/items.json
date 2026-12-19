@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "9530ff930629",
+   "title": "600만부 찍어도 품귀···은행 달력의 이유 있는 인기",
+   "source": "뉴스웨이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MM0RKMHZnd1JPWTNSNmNpOGlHQ1BHNkhXWTJSRjBUWk5wbDJEZGRXQnpSNDZWcVJMQVFlWXBnWXQySzV2a0s3NWhrT1J0Sl9MeksyanlDanFSSHoyX21oVmRrUEg0QjhGX0E?oc=5",
+   "publishedAt": "2026-12-19T03:55:05.000Z",
+   "date": "2026-12-19",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-19T05:19:05.389Z",
+   "cluster": "9530ff930629"
+  },
+  {
+   "id": "bb0b52600399",
+   "title": "은행 달력만 탐나나요?…‘개미’ 취향 저격한 삼성운용 ETF 달력",
+   "source": "쿠키뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYVkhlTnhndGNnZzR5U29aNEs2ZlFBdWF1emJ3OFdPOEpYUzM0aXZYZVJsLXEwN3NiNmItWEdtOS0zUFE5VzRxbmEzc0NOdE1CLWwtSVFjTksxN2I1UlVSMG5kNA?oc=5",
+   "publishedAt": "2026-12-18T21:00:04.000Z",
+   "date": "2026-12-19",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-19T05:19:05.389Z",
+   "cluster": "bb0b52600399"
+  },
+  {
    "id": "484e89f00048",
    "title": "전남광주통합특별시, 무등산권 세계지질공원 홍보달력 배부 > 뉴스",
    "source": "더코리아",
@@ -4113,6 +4151,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-17T19:03:17.773Z",
    "cluster": "e543589fc130"
+  },
+  {
+   "id": "065aa5c15f05",
+   "title": "우리금융, 2027년 달력 전통 무형유산 담아…문화자산 보존 앞장",
+   "source": "메가경제",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IY0JVa19tVUdnOXhLbjhZaHBEQjRvR1FHZW9GbUpwbHNIQXJRRDZpVEJobHpmaGtndHhKUmZWd01MMUlBZVIyUE96dVFOT0xuYWNRNGFZNWcxbnBfYlctUEFRSmxwb3Zfam5ZWnl3aVFQUzVz0gFyQVVfeXFMT0o2cnpaQW13YWN1eUFEb0NMWVBkc0piQzJtRi1QaF85WUUxVTZHRzVLTzdBN1Rnb0NRWnN1dXdEU3hFXzBnRkp4U3NoZXp4bTFobjZqQ0V3VXo2WGt0TGdqaTNiVE4wdzFqWXZfMlA1cGN3?oc=5",
+   "publishedAt": "2026-11-03T08:00:00.000Z",
+   "date": "2026-11-03",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "woori"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-19T05:19:05.389Z",
+   "cluster": "81c9b8ee49a7"
   },
   {
    "id": "15828edc00fe",
