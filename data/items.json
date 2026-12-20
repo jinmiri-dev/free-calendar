@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "9ec113b69d8c",
+   "title": "우리은행 '우리WON뱅킹', 12월 관심도 2.8배...아이유 달력·연말 이벤트에 소비자 관심 4배",
+   "source": "빅데이터뉴스",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43WGZyZzhoamt2RHJjZlNVd29INTJJaXNpS01BV0x5bWpsbXlwajR0MnpXdGJQeC1VRzVtakJ3SkREaEk3aVdIaXVXS2dFTnlxNEpjLW50VUhWSUN0Nk5URHZtYmlnaFQwOGxRalNBX1VZSTR3R3dMUGUybG0?oc=5",
+   "publishedAt": "2026-12-20T09:04:52.000Z",
+   "date": "2026-12-20",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "woori"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-20T18:28:34.134Z",
+   "cluster": "9ec113b69d8c"
+  },
+  {
+   "id": "ebd471b796a1",
+   "title": "무등산권 세계지질공원, 자매공원 담은 홍보달력 무료 배부",
+   "source": "전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81LVhmVVAwem9RSEw2NVNiYmY4LXlKZk9hUXF2Rmw3ZTFNX0dKbmFaNk10VUdPZ01CUEY2b2tGOGRCRXU5cndRM2cwbHJvNXllX3hrTDlvRVFIeHAwQWtwS0NUYmhXcDVoN2drRnBoUQ?oc=5",
+   "publishedAt": "2026-12-20T05:13:08.000Z",
+   "date": "2026-12-20",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-20T18:28:34.134Z",
+   "cluster": "cdb4c2daa9e6"
+  },
+  {
    "id": "9530ff930629",
    "title": "600만부 찍어도 품귀···은행 달력의 이유 있는 인기",
    "source": "뉴스웨이",
@@ -98,6 +136,27 @@
    "via": "google-news",
    "firstSeen": "2026-12-18T18:58:03.534Z",
    "cluster": "cdb4c2daa9e6"
+  },
+  {
+   "id": "66f2e04877f2",
+   "title": "경남 지역장애인보건의료센터, ‘2021년도 점자달력’ 배포",
+   "source": "에이블뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJcFA2aThKR0xVTGZYeEdLQkpOQjYyZ0kwTnBrN1BqRTF6Qkd2dU84WTZkRWhCVUw5bk1BMjhJSjl1Z1ZQVDJnM1pXN1Vud1JjQk5xYzBRdTdFZmZPblNjbnRCdERBT3R1QnZjatIBcEFVX3lxTFAyZGdvQXpzUVU1aTU0M09pTkZ0WmlrVEFxRFFnMndidk9QdWU2SURKbk53RUFBNWdWTl96UmVfVzNmeXVreFFkek1ydlhhdGFZTXRWS0VCeXpnRVMzaU1zQnR1TFd1YTNaQkJhS3d4RnY?oc=5",
+   "publishedAt": "2026-12-18T09:00:00.000Z",
+   "date": "2026-12-18",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [
+    "경남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-20T18:28:34.134Z",
+   "cluster": "66f2e04877f2"
   },
   {
    "id": "c07a7e1b8de6",
