@@ -1,6 +1,101 @@
 {
  "items": [
   {
+   "id": "a1aeaece773c",
+   "title": "ㅇㅈㅊ) 버거킹 내일부터 레트로 달력 증정(모닝 한정)",
+   "source": "디시 뉴이재명",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=newjml&no=128031",
+   "publishedAt": "2026-12-22T10:04:00.000Z",
+   "date": "2026-12-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-22T15:55:17.868Z",
+   "cluster": "a1aeaece773c"
+  },
+  {
+   "id": "6868f4163a81",
+   "title": "김천시, 2027년 포도·자두 재배 매뉴얼 달력 제작 배부",
+   "source": "다경뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBcE94Q3liblJpdXhfTFIyNmUxdEhaTXZFcFNYdm9zdS1tRWsxTGllRVdOQkRoY2xJbU9EVnJlb1ZENDlo?oc=5",
+   "publishedAt": "2026-12-22T09:32:00.000Z",
+   "date": "2026-12-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-22T15:55:17.868Z",
+   "cluster": "6f14963a69f1"
+  },
+  {
+   "id": "6f14963a69f1",
+   "title": "김천시, 포도·자두 재배 매뉴얼 달력 9000부 제작·배부",
+   "source": "www.hidomin.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMzdoV2huLW92NktaTzY5NUQ0NDFETTFJa1FYRGRRbjlBc1k4NGhmVndzSU5zYlFvU0dKNVd1NEdUTmM3VGs2dFc2N3l5clBUNzA1Qkl4MUxqLVJjSkZtVEFDdmI2UE5Jemc?oc=5",
+   "publishedAt": "2026-12-22T09:27:00.000Z",
+   "date": "2026-12-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-22T15:55:17.868Z",
+   "cluster": "6f14963a69f1"
+  },
+  {
+   "id": "6b201192711d",
+   "title": "“공짜 달력이 5만원?”...재물운 부르는 은행 달력 중고거래 시장서 웃돈 붙어",
+   "source": "전민일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GRnk3cHZpanp1bWExQVl3NVFHT3ppTE5ERkRrZVlrSUN1UlBac2EtZFVVUXhmeHdqbEUzMk5sUmNCanpYdTdFckNZaDlHbGc2M0huclFRR3p6SldjU3Ezd2h6YTFGTzhhUEVn?oc=5",
+   "publishedAt": "2026-12-22T07:40:07.000Z",
+   "date": "2026-12-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-22T15:55:17.868Z",
+   "cluster": "6b201192711d"
+  },
+  {
+   "id": "61a9068b2bcc",
+   "title": "조계사 동지 ‘팥죽’, 새해 ‘달력’ 나눔",
+   "source": "불교신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZHFGRzRYVGE1dkdrX1l4VFFQX2dia1hBdi1mZzlpYmtDR3BuN0tNUlo5ZUw4M3RFVEdqODd1Tl9tLVU4cjdSMHRLejR4Q0gyR2JwdDdScFFYdGIzeWppODUtcmU2OFpnMUHSAWxBVV95cUxNY05OeDVhVWJuTFRGU002dFV5Qk1FYm5adk9lYWtkeDE0ZFZPVjhHR3V4TFM3YjE5Ukxha2ctMWpvVnBIcFdZVXJjZG5VQTJvblp1MERwcnk2YVFKeHcwZjhQVVY1UUlGbVR4c24?oc=5",
+   "publishedAt": "2026-12-22T04:37:49.000Z",
+   "date": "2026-12-22",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-22T15:55:17.868Z",
+   "cluster": "61a9068b2bcc"
+  },
+  {
    "id": "0a970b6a5989",
    "title": "새해 달력 구하러 은행 돌고 우체국까지⋯품귀 현상",
    "source": "전북도민일보",
