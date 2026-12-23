@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "id": "c97d0c568267",
+   "title": "천안시, 크리스마스이브에 ‘누비·또와’ 달력 100부 무료 배부",
+   "source": "뉴스파고",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnZkJKamlJSkNhOWt1YmF0Y0xQc2w2cnJLS1poa1ZmdExGUlZSX2dYNkJ0UXc0OFNtQzlyWmpwbUk2QjE0?oc=5",
+   "publishedAt": "2026-12-23T04:56:00.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T11:32:04.132Z",
+   "cluster": "04f330db7b70"
+  },
+  {
+   "id": "402428a20b3e",
+   "title": "천안시, 크리스마스이브 ‘누비·또와’ 2027년 달력 100부 선착순 무료 배부",
+   "source": "아산데일리",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjWERBS3RkOXRkNFlwWmoyS21xNUNGZE1rSkdUZTd5UmZYTG9RcmRlaWN6YlJ3QW5CV0dfVms5WDdaaFhZckZZRHBtbk1fTDRaMkE0?oc=5",
+   "publishedAt": "2026-12-23T03:51:33.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T11:32:04.132Z",
+   "cluster": "04f330db7b70"
+  },
+  {
+   "id": "a610955a14d9",
+   "title": "천안시, 24일 누비·또와 새해 달력 100부 무료 배부",
+   "source": "뉴스충청인",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE90VmFJZFY2RXk3b3RSbURUMzFuRDcybDBUdFpyRlF6T2UtWWdmSnRzNUxPVEowamNpekt1TVp3bjlwY0prc1E?oc=5",
+   "publishedAt": "2026-12-23T02:48:32.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T11:32:04.132Z",
+   "cluster": "04f330db7b70"
+  },
+  {
+   "id": "0f1d48d56861",
+   "title": "동짓날 봉은사, 무료 팥죽 나눔·2027년 새해 달력 배부",
+   "source": "아시아통신",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5INmsybjlCU3BFNTlMb2pkM3VTMkVzSFBDa2JEUnVRQ0trVWtiNlV5b0lVSWlETENfc2FqTlBpVzl2NHZQb3RqUzRhZXhNS2g0NThSUVFOXzBGR2s?oc=5",
+   "publishedAt": "2026-12-23T01:13:24.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T11:32:04.132Z",
+   "cluster": "0f1d48d56861"
+  },
+  {
+   "id": "999a18b3dd29",
+   "title": "천안시, 크리스마스이브에 관광캐릭터 달력 100부 선착순 무료 배부",
+   "source": "뉴데일리 충청세종",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYVjJ6VTFlZWZ2U3JxbmZPSnEzd205RG1uVjhQd3Q1bkdRNTdiZkx0TDlFVVVsMFhvTU1JaENCWGtUQjVNRTBoS3NKRVdWbGFLMXUxUGtfblhGekk5aFpOdjFIVFdrNlRqeFBDT3ZxSW1OVVRkT0VtM3hn0gF_QVVfeXFMT1M2dm40NUpmWWVEQ0VEendUOGdEc2daa05rcFE2S2RuVkdmMHJJZ3JWWnNrSC1hWUJ3aEpiZlBjQUxRV1MyM3FoVXlMVTdaN1dSMDJWamJqdVNBN2Fudm1sNXkyQ3ZIUG03Zm9WOUlZX3V5OVZnRkNVVEl0b2Z0dw?oc=5",
+   "publishedAt": "2026-12-23T00:39:19.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T11:32:04.132Z",
+   "cluster": "04f330db7b70"
+  },
+  {
    "id": "04f330db7b70",
    "title": "천안시, 크리스마스이브에 ‘누비·또와’ 새해 달력 배부",
    "source": "충남문화신문",
