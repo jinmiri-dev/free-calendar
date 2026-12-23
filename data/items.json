@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "id": "04f330db7b70",
+   "title": "천안시, 크리스마스이브에 ‘누비·또와’ 새해 달력 배부",
+   "source": "충남문화신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90TEQxQ1dBSlJQejZHSVltZldscnNybEpHSTVndmhFeDJPWW5YaTFZS0VWY3dQTzJUNVU2ZHRZLW5BWlZLWkI5ZXdFd1ViM2w4cjBiVUtNU2NKNlFlWWNfd25oRXllN1FfVXfSAWxBVV95cUxQRlRLLVNiR29rVS1abC1hVFlIejkxampGT0p1NWJHOUdnSTVqUWZHdnRiLXJvaXFEdG1tMksyUXZ3M0JNRnI5eHBIVG9BQVJkM3JTRkZKSGpSZ0dJRnBJbm1qV05GbVlhMktUVDY?oc=5",
+   "publishedAt": "2026-12-23T00:30:12.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T02:26:42.260Z",
+   "cluster": "04f330db7b70"
+  },
+  {
+   "id": "3ddb85322264",
+   "title": "\"크리스마스이브에 '누비·또와' 달력 받으세요\"… 천안시, 24일 2027년 관광 달력 무료 배부",
+   "source": "m.ctnews.kr",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0NTZSTnNLb1lHMGNSWTNTczlqRVE3NmZtUExZR1lLLVJPMk5xQWlILWV0bmJRMktlMExVTm5XX1JCeFhFbFJnY0EweHVSMmFW?oc=5",
+   "publishedAt": "2026-12-23T00:16:11.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T02:26:42.260Z",
+   "cluster": "d2780cc57084"
+  },
+  {
+   "id": "ef6e399124b8",
+   "title": "인스타 팔로우하면 2027년 '누비·또와' 달력이 무료 천안시, 24일 행사",
+   "source": "www.gukjenews.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9paXhwbkQ4Q3JmdUxSaUxLdUxWU3R6cWtwRUFmeWtFTVZ1aHlFYUFaRnE0UUdsaW1XRFkwdG9WNkYyZzRPbFl1NkFTOVpVSGtzY3BTWnItN1g4bmhDcERJZTJOdVVHREVySGRfX09n?oc=5",
+   "publishedAt": "2026-12-23T00:02:23.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T02:26:42.260Z",
+   "cluster": "ef6e399124b8"
+  },
+  {
+   "id": "23ff914a1582",
+   "title": "삼척 남양동, 복지정보 담은 달력 350부 배부…정보취약계층 접근성 높인다",
+   "source": "http://www.reporternside.com/",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVYS1QVENBcVdpS1ZlYUtJZk45VU00dHNFbXNCcUpsYndWc0kzaHlrdTk4T3lTOW1FSmdXNWZjOFAyaVptcjdWdkc4c1g3SFczWTVMRE10VFd3MHFHQnM3eHg5dmNYcWFobm1yOWxFQnVKdw?oc=5",
+   "publishedAt": "2026-12-22T23:45:03.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T02:26:42.260Z",
+   "cluster": "23ff914a1582"
+  },
+  {
+   "id": "d2780cc57084",
+   "title": "[천안소식] 크리스마스이브에 ‘누비·또와’ 2027년 달력 무료 배부 외",
+   "source": "데일리한국",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PQnFaRlhnOUM5TlJzbmtuTjNsQlpOalctZHRPMnFJbU9jTzdmVFpLZGpmbGRVaEptSFp5QW9fQkdJa3NqMGxXNGZTSUtzMkQ2cHFYN2hocVNiaVFLeEd4Q2htQnZwSlBHNUZmcWt0Y9IBc0FVX3lxTE9HaTMwS0lxMV9pT1VwZEIxTkkycy02S3E3aTZ2ZC1nYWcwVkh2ZnA5RnV1WUIxNGZFUDNqbzVjYy1Sc2E2d1h3M00tNk04bXV2c2ZaMmg1NF94eDNBaUJzcGxPb01md2hsNnU0RkgyNFpTNDA?oc=5",
+   "publishedAt": "2026-12-22T23:07:44.000Z",
+   "date": "2026-12-23",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [
+    "충남"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-23T02:26:42.260Z",
+   "cluster": "d2780cc57084"
+  },
+  {
    "id": "a1aeaece773c",
    "title": "ㅇㅈㅊ) 버거킹 내일부터 레트로 달력 증정(모닝 한정)",
    "source": "디시 뉴이재명",
