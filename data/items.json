@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "id": "2d0b58232212",
+   "title": "서울 용산구, 2027년 안심복지 달력 4천 부 배부",
+   "source": "데일리메이커",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYklJWm1pRW5jLTl1TGRXQWxIUC1IN3k2dlYteFRCYnpWeHk4R2tqM0pkcEtzbEVjd21KOUFFLVIzSFhjSWxwSjZzSTBiSWhnREp5WTloYUJVTHpwZC1WUE5WZDBNQQ?oc=5",
+   "publishedAt": "2026-12-27T23:40:00.000Z",
+   "date": "2026-12-28",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [
+    "서울"
+   ],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-27T23:58:02.930Z",
+   "cluster": "2d0b58232212"
+  },
+  {
+   "id": "b1384e0927f5",
+   "title": "용산구, 2027년 ‘들리는’ 용산 안심복지 달력 제작·배부",
+   "source": "뉴스파이어",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JR0dlZ3pDb09jS0VTUHRtOGlOZHRHTjNEdkprVUtSWTZsZS1hMFRTQTBlNEpHTktwZ0RJVW1HYjhaWHRtaVNEdmstM0pSQ3RMRENzY2pPMEtEcDhyR2Q1Ql9CTXcweUFIaWtCNG5aMA?oc=5",
+   "publishedAt": "2026-12-27T22:34:39.000Z",
+   "date": "2026-12-28",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-27T23:58:02.930Z",
+   "cluster": "b1384e0927f5"
+  },
+  {
    "id": "8fe80e3692d5",
    "title": "천안시, 크리스마스이브 ‘누비·또와’ 새해 달력 100부 무료 배부",
    "source": "뉴스아이이에스",
@@ -4134,7 +4174,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-26T00:05:33.305Z",
-   "cluster": "47ada78bf8ca"
+   "cluster": "1dd6613d037b"
   },
   {
    "id": "540f7d21225a",
@@ -4365,6 +4405,25 @@
    "cluster": "acdd7aa29657"
   },
   {
+   "id": "1dd6613d037b",
+   "title": "니콘이미징코리아, '2027 캘린더' 증정 행사 진행",
+   "source": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Mzk4VjRHX2dhcFRieDFkcWNwaG9aR3RjWnR4R19SV2I1Y1NiYkVvVFZuajZ3ZUZRc01BU25obS1ObzhQbjZDTGxka2RfelEwMi1uNk13?oc=5",
+   "publishedAt": "2026-11-09T08:00:00.000Z",
+   "date": "2026-11-09",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-27T23:58:02.930Z",
+   "cluster": "1dd6613d037b"
+  },
+  {
    "id": "47ada78bf8ca",
    "title": "니콘이미징코리아, '2027 한정판 캘린더' 증정 이벤트…1500명 추첨",
    "source": "뉴스플릭스",
@@ -4381,7 +4440,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-15T11:33:10.261Z",
-   "cluster": "47ada78bf8ca"
+   "cluster": "1dd6613d037b"
   },
   {
    "id": "737ea5720c3e",
@@ -4400,7 +4459,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
-   "cluster": "47ada78bf8ca"
+   "cluster": "1dd6613d037b"
   },
   {
    "id": "f4030872fef0",
@@ -4419,7 +4478,7 @@
    "districts": [],
    "via": "google-news",
    "firstSeen": "2026-12-11T05:55:55.174Z",
-   "cluster": "47ada78bf8ca"
+   "cluster": "1dd6613d037b"
   },
   {
    "id": "18521137f777",
