@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "cdf4f9d26d32",
+   "title": "세금 납부 기한 한눈에… 괴산군 세정달력 1200부 배부",
+   "source": "더퍼블릭",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tOWd4emV3UkxaY1k3N0poMG4wSXJKMTE2bHYyOExaZlFvXzI3Zm11ZGh2Wi14UjJOUTdqdUNGMTFNOEtyeDZaMzNKZ3kxRU5vMS04QzA1MEVFbjZjT04xTEpMeF9ZZ3FQYjNZ0gFvQVVfeXFMTnVDc1gySkdvU3NTQV9zSEcwNy1uNWlSMUpUWGFSZlp4dndrQWtVOHZjbTNQV2h5MFNfT0J5SHNtZENjTmpVc3Q2eVNnNXJXX2xiYjEwd1o3Rjc4elBUWG4yM3lLMEhZWlR4R21US2xR?oc=5",
+   "publishedAt": "2026-12-29T02:07:09.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T03:00:00.919Z",
+   "cluster": "cdf4f9d26d32"
+  },
+  {
+   "id": "95a3e0dc5580",
+   "title": "은행 달력 아직 받으려면… 5대 은행 606만 부 품절 뒤 남은 곳",
+   "source": "https://www.diarypoint.com/",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kdGJLY3NEYWhBQ3YyT3luLWNpbjhpNGlPaG5uQzBnTER4TlFaQUxLZVpHWF9XMy1JQUJUZDlDVjRNcmJDTVZ5QkVCZXdiS1hYQlNpZnZpLXRFS1JhWkIwM2tKVGlBSHM3NnBB?oc=5",
+   "publishedAt": "2026-12-29T01:54:00.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T03:00:00.919Z",
+   "cluster": "95a3e0dc5580"
+  },
+  {
+   "id": "79f7826d9715",
+   "title": "괴산군, ‘2027년 지방세 세정 달력’ 1,200부 제작·배부",
+   "source": "괴산타임즈",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrM2N1YkNkUmV4ak1zSnVCbTFVQ3k4LVNra0VUR2lMTFI0MGJjWDhKSmtPcXE0LWJTSUtwMHc5TlpQUUJIejNQeE9CbmMtT2JKQ0dGdHZ0ZE9Lc1lJYnBweGVJY0c0SjlRYTM1WTJR?oc=5",
+   "publishedAt": "2026-12-28T23:19:42.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T03:00:00.919Z",
+   "cluster": "79f7826d9715"
+  },
+  {
    "id": "f2c7df26a1a2",
    "title": "용산구, '2027년 안심복지 달력' 4천 부 배부…소리로도 듣는다",
    "source": "톱뉴스",
