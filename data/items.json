@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "8232a630eaf6",
+   "title": "새해, 건강을 걸어두세요! \"은행 달력은 돈을 모으고, 병원 달력은 건강을 더한다\"",
+   "source": "뉴스인",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YaWgtS1Zia29MMHZVZm9uamxQcHB6LUZYeHNTRmlGbzU0anBaZ05WWlg3YzZYTy1pNl8xTkFfSUZNb1Z1ZEY3QW1XejdzZTJpbi1aQ3U1TFlJRVk5SDBRMXUwUHQ3Z0kyVVhj?oc=5",
+   "publishedAt": "2026-12-29T11:36:34.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T12:38:41.552Z",
+   "cluster": "8232a630eaf6"
+  },
+  {
+   "id": "19b98e0e239d",
+   "title": "괴산군, '2027년 지방세 세정 달력' 1천200부 제작·배부",
+   "source": "충북일보",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wb21GbkRwSFpZaXdCenA5VzR6LVFiMEVnYnR5NmU5TWRpM1B1d3VqbjUtMFdFM0J0THVaTDl1RXZqOG9KX29obHZ4QU9GRWxyNmM0b3d1Q1B6TjEya2hQX0FB?oc=5",
+   "publishedAt": "2026-12-29T04:54:08.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T12:38:41.552Z",
+   "cluster": "79f7826d9715"
+  },
+  {
+   "id": "967994ddf4ed",
+   "title": "토끼풀 캘린더 벌써 품절이네",
+   "source": "디시 더불어민주당 비대위",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=democraticpolitics&no=903493",
+   "publishedAt": "2026-12-29T04:38:00.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "soldout",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2026-12-29T12:38:41.552Z",
+   "cluster": "967994ddf4ed"
+  },
+  {
    "id": "cdf4f9d26d32",
    "title": "세금 납부 기한 한눈에… 괴산군 세정달력 1200부 배부",
    "source": "더퍼블릭",
@@ -39,6 +96,25 @@
    "cluster": "95a3e0dc5580"
   },
   {
+   "id": "c691162bfd7c",
+   "title": "괴산군, 지방세 납부 편의 돕는 세정 달력 배부",
+   "source": "K-Life TV",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uR2dEWXY3LU5BRFVVR0lVNDJ2VDVTMDZwMlloUnJmdmI3bkpmUDBkWDY5emNWT0g3R1gtaWNQbGZWWUw1VmRaWmp4RlNzeWFvN05reUdGWXJpbkx5Y1NpYk5qQm1GUW1WVlh6YQ?oc=5",
+   "publishedAt": "2026-12-29T00:37:27.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "public"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T12:38:41.552Z",
+   "cluster": "79f7826d9715"
+  },
+  {
    "id": "79f7826d9715",
    "title": "괴산군, ‘2027년 지방세 세정 달력’ 1,200부 제작·배부",
    "source": "괴산타임즈",
@@ -56,6 +132,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-29T03:00:00.919Z",
    "cluster": "79f7826d9715"
+  },
+  {
+   "id": "ba7f4b58fcdd",
+   "title": "27년 레트로 벽달력 음력 절기 큰 글씨 2027년 달력 은행 새해 A2",
+   "source": "판다랭크",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nMTJRZGhUWmllRkFUWXB2dl9HX08wMEROcC11bzVLSUxhNDc4REVIVEhHS2dhTzVPWU0zNFhXUXhGZUhXNnlz?oc=5",
+   "publishedAt": "2026-12-28T18:07:44.000Z",
+   "date": "2026-12-29",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2026-12-29T12:38:41.552Z",
+   "cluster": "ba7f4b58fcdd"
   },
   {
    "id": "f2c7df26a1a2",
