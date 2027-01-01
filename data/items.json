@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "bb8e8025a86f",
+   "title": "부영그룹, 정미년 맞아 입주민·학교에 달력 약 9만 부 배포",
+   "source": "우먼컨슈머",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DeGJFQkg1cXpaRi10Tm9DRkh6dTJuek1fSDZzZ3VLV1pwMUNic2dmSGx1dXNWUHUyVjFrWUI1MUt0V2VQOEtkZDZwQmc5djJrTTB4QnA3RmVBemJIQ1J4dEo4ZTdlVDMy?oc=5",
+   "publishedAt": "2026-12-31T05:39:08.000Z",
+   "date": "2026-12-31",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2027-01-01T07:00:15.701Z",
+   "cluster": "bb8e8025a86f"
+  },
+  {
    "id": "825326546dbf",
    "title": "전남광주소방본부, '2027년 소방안전달력' 제작·배포",
    "source": "연합뉴스",
@@ -884,6 +903,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-20T18:28:34.134Z",
    "cluster": "66f2e04877f2"
+  },
+  {
+   "id": "4a3b1844012c",
+   "title": "은행 달력 대신 정착한 벽달력",
+   "source": "판다랭크",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ydzJoM09QZ29oU1V2LUh4U0p2ZGctbEp3eUVlNFdBUEs2UEtsbW5NSjRhcG9WU25HZ3dKazJuQTU5NWZrMHVV?oc=5",
+   "publishedAt": "2026-12-18T08:00:00.000Z",
+   "date": "2026-12-18",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2027-01-01T07:00:15.701Z",
+   "cluster": "4a3b1844012c"
   },
   {
    "id": "c07a7e1b8de6",
@@ -5526,6 +5564,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-07T02:31:40.780Z",
    "cluster": "81c9b8ee49a7"
+  },
+  {
+   "id": "966480134402",
+   "title": "'훈맹정음’ 100주년…한화 점자달력 4만부 배포",
+   "source": "코리아리포트",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHLWl0Q1lQc1d2YTAwVE13OUhrUnEwanhheVhrTWQ2aXlDN2s5dnhxVXVyREVkTHFKM1pTd1ZMU3J2VlJmb2JnaW5BeHFTVkRVcnhFd3lOTFlwZk9qanJfQ2UxSkprcmhGYWQ2NWFPQnM?oc=5",
+   "publishedAt": "2026-11-02T08:00:00.000Z",
+   "date": "2026-11-02",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2027-01-01T07:00:15.701Z",
+   "cluster": "966480134402"
   },
   {
    "id": "dbc8c043346c",
