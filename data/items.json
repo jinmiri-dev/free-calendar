@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "20ddb9236b47",
+   "title": "“은행 달력은 재물운, 병원 달력은 건강운”",
+   "source": "스포츠월드",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MZUpvSm03ZmxuX1FwUXBDaERIUE9tOGl6SkdTdWxRTjFvZ3lhOGd1RTd5SjhhaWxkX0xXdFhUNmlaM2dSUkNVV2lIeWRZYzJkSUQ5ajlqNlBvajJicTA1SEN3?oc=5",
+   "publishedAt": "2027-01-02T02:08:22.000Z",
+   "date": "2027-01-02",
+   "eventDate": null,
+   "period": null,
+   "kind": "info",
+   "institutions": [
+    "common"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2027-01-02T06:30:33.597Z",
+   "cluster": "20ddb9236b47"
+  },
+  {
+   "id": "e351be90acb1",
+   "title": "2027년 달력 PDF·한글 파일 무료 나눔 (음력·공휴일 표시, A4 인쇄용)",
+   "source": "디시 공부하자",
+   "url": "https://gall.dcinside.com/mgallery/board/view/?id=study&no=6837",
+   "publishedAt": "2027-01-02T02:08:00.000Z",
+   "date": "2027-01-02",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "dcinside",
+   "firstSeen": "2027-01-02T06:30:33.597Z",
+   "cluster": "e351be90acb1"
+  },
+  {
    "id": "3dfa9312e20b",
    "title": "부영그룹, 2027년 새해 맞아···입주민·학교 달력 9만부 배부",
    "source": "마일드경제",
@@ -5051,6 +5089,25 @@
    "via": "google-news",
    "firstSeen": "2026-12-09T21:09:41.397Z",
    "cluster": "07a91ef4c037"
+  },
+  {
+   "id": "8a67111475c0",
+   "title": "“시각장애인도 ‘춘식이’ 느낀다”…카카오, ‘2027 점자달력’ 배포",
+   "source": "문화일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjZFd4bF9NR2Z5RDZRcl9Ca1lHdzJiUFRLcnRlVDRMcmVOUl8zVEtJLTZILW15NllyQ0NNbkg2bmt1OEEtZko3eW1NN3pPNTZY?oc=5",
+   "publishedAt": "2026-11-04T08:00:00.000Z",
+   "date": "2026-11-04",
+   "eventDate": null,
+   "period": null,
+   "kind": "start",
+   "institutions": [
+    "event"
+   ],
+   "regions": [],
+   "districts": [],
+   "via": "google-news",
+   "firstSeen": "2027-01-02T06:30:33.597Z",
+   "cluster": "8a67111475c0"
   },
   {
    "id": "989f188d2d0d",
